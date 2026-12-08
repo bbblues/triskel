@@ -158,7 +158,7 @@ Ao completar **10 marcos** (Capítulo 8), o personagem sobe de nível (até o **
 
 1. **Testes de Evolução de Atributos:** para **cada um** dos seus três atributos (`COR`, `MEN` e `INS`), role o **Dado de Evolução** da sua classe. Se o resultado for **maior** que o valor atual do atributo, aquele atributo aumenta em **+1** (teto global **`8`**; o teto natural é o valor máximo do dado — `1d6` para em `6`). Em seguida, atualize seus valores derivados: cada `+1` em **Corpo** aumenta automaticamente sua Vitalidade máxima em **`+3`**; recalcule também a **Moral Base** caso a soma dos três atributos tenha mudado de faixa.
    - *Válvula de teto:* se um atributo já atingiu seu teto máximo e não pode mais evoluir, ao subir de nível o personagem ganha **`+1` de Vitalidade máxima** ou pode fazer **1 teste extra** em outro atributo ainda abaixo do teto (à sua escolha).
-2. **Rolagem na Tabela de Classe:** role `1d20` na tabela de progressão exclusiva da sua classe (Capítulo 3). Se você já possuir todos os talentos de classe disponíveis (ou já tiver atingido o teto de uma entrada), role novamente até obter um resultado válido.
+2. **Rolagem na Tabela de Classe:** role `1d20` na tabela de progressão exclusiva da sua classe (Capítulo 3). Se a entrada sorteada já estiver no teto (por exemplo, *Especialização em Dano* no `+3` ou *Primor* no limite por Forma), role novamente até obter um resultado válido.
 
 ---
 

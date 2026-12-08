@@ -107,13 +107,13 @@ Valor esperado no Nv 10, partindo do valor inicial indicado (1 ou 3), e chance d
 
 ## 5. Derivados no Nv 10 (com as decisões atuais)
 
-Premissas: base por classe, escudo leve (+1) para todos, escudo pesado (+2) para o Combatente, **sem talentos de Esquiva e sem teto**, escada de armadura `1/3/5/7/8` e chefe de referência **+8 / 2d8+6 (15)**.
+Premissas: base por classe, escudo leve (+1) para os demais, escudo pesado (+2) para o Combatente e o Arauto, **sem talentos de Esquiva e sem teto**, escada de armadura `1/3/5/7/8` e chefe de referência **+8 / 2d8+6 (15)**.
 
 | Classe | COR | Vitalidade | Esquiva | RD | Dano/ataque | Golpes até cair |
 |---|---|---|---|---|---|---|
 | **Combatente** | 7,97 | **34** | 16,9 | 6 | **5,4** | **6,3** |
 | **Ladino** | 5,03 | 25 | 17,97 | 1 | 7,7 | 3,2 |
-| **Arauto** | 6,50 | 30 | 14,9 | 3 | 8,4 | 3,6 |
+| **Arauto** | 6,50 | 30 | 15,9 | 3 | 7,9 | 3,8 |
 | **Especialista** | 5,90 | 28 | 14,9 | 3 | 8,4 | 3,3 |
 | **Arcanista** | 3,96 | 22 | 14,9 | 2 | 9,1 | **2,4** |
 
@@ -138,7 +138,7 @@ Premissas: base por classe, escudo leve (+1) para todos, escudo pesado (+2) para
 - Esquiva = base da classe + INS + escudo − 2 × Corpo faltante; base 9/9/8/8/8.
 - **Sem teto de Esquiva** — o maior valor do jogo é ~18 (Ladino).
 - Escada de exigência de Corpo: `RD 1→1 · 2→3 · 3→5 · 4→7 · 5→8`; Armadura Familiar ignora 1.
-- Dois escudos: leve +1 (todos), pesado +2 (talento do Combatente, sem Corpo); ambos ocupam uma mão.
+- Dois escudos: leve +1 (todos), pesado +2 (talento do Combatente e do Arauto, sem Corpo); ambos ocupam uma mão.
 - **Armadura Familiar é a única fonte de RD fora da armadura (+1).** `Defesa Aprimorada`, `Reflexos` e `Esquiva Aprimorada` foram removidos; o Ladino não tem bônus de Esquiva de classe nem de talento.
 - Contusão: `min(max(0, COR − 2), teto da arma)` — desarmado/cajado 1, tacape/mangual 2, maça/martelo 3, **malho 5**.
 - **RD total máximo 8** (armadura + Armadura Familiar + Origem).
@@ -149,7 +149,7 @@ Premissas: base por classe, escudo leve (+1) para todos, escudo pesado (+2) para
 - **Armas:** todas abertas a todas as classes; ataque = `d20 + atributo regente` escolhido pelo jogador. Não há proficiência, categoria ou restrição de arma.
 - **Treino:** sem treino = normal; treinado = **Vantagem**. Só a magia pune a falta de fluência na Forma (**Desvantagem**).
 - **Antecedentes:** Origem escolhida; Ocupação sorteada em `1d12`; bônus de Ocupação em aberto.
-- **Arauto** (antigo **Druida**): classe híbrida de fé; `+1` COR ou INS, `1d8`/`1d8`/`1d8`, Esquiva 8, Moral Base `+2`. **Primor limitado a `+1` por Forma** e tabela com 35% de magia contra 45% do Arcanista — é o que garante o contrato: **abaixo do Combatente no combate, abaixo do Arcanista na magia**.
+- **Arauto** (antigo **Druida**): classe híbrida de fé; `+1` COR ou INS, `1d8`/`1d8`/`1d8`, Esquiva 8, Moral Base `+2`, **escudo pesado** como o Combatente. **Primor limitado a `+1` por Forma** e tabela com 35% de magia contra 45% do Arcanista — é o que garante o contrato: **abaixo do Combatente no combate, abaixo do Arcanista na magia**.
 
 **Aberto (precisa de decisão):**
 - Conjuradores 2x mais frágeis que o Combatente: **agendado — será corrigido com talentos**, não com regra de Esquiva.

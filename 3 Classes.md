@@ -2,8 +2,6 @@
 
 Sua classe define seu arquétipo, seu papel no grupo, suas proficiências, seus talentos iniciais e os **Dados de Evolução** que regem o crescimento dos seus atributos. Em Triskel, a classe **não define mais o povo**: a **Origem** (Capítulo 2) diz de onde você vem; a **Classe** diz o que você faz. Qualquer Origem pode seguir qualquer Classe.
 
-Neste capítulo estão as cinco classes: **Combatente**, **Ladino**, **Especialista**, **Arcanista** e **Arauto**. **Fomoriano** e **Shide** não são classes; são Origens (Capítulo 2).
-
 **Visão geral**
 
 | Classe | Bônus | Papel | Conjura com |
@@ -14,9 +12,7 @@ Neste capítulo estão as cinco classes: **Combatente**, **Ladino**, **Especiali
 | **Arcanista** | +1 MEN | Magia por estudo e disciplina | **Mente** |
 | **Arauto** | +1 COR ou INS | Combate e magia por fé (híbrido) | **Moral** |
 
-**Ladino x Especialista:** o Ladino é o arquétipo de **Instinto** — infiltração, precisão, armadilhas e combate furtivo. O Especialista é a classe **não mágica de Mente** — conhecimento, alquimia, medicina, reparos, persuasão e apoio. As ferramentas não se cruzam na progressão: Ladino fica com **Ladinagem/Armadilhas**; Especialista com **Alquimia/Medicina/Reparos**.
-
-**Progressão por nível:** não há ganho automático de Vitalidade por nível — sua Vitalidade máxima é sempre **`10 + (3 × Corpo permanente)`** mais os bônus de talentos como *Vigor*. Ao subir de nível (Capítulo 8), você testa a evolução de cada atributo com o dado correspondente da sua classe e rola **1d20** na sua tabela de progressão exclusiva. Cada classe possui sua própria faixa de **Talento de Classe** na tabela; se você já possuir todos os talentos de classe disponíveis (ou já tiver atingido o teto de uma entrada), role novamente até obter um resultado válido. O nível máximo é **10**.
+**Progressão por nível:** não há ganho automático de Vitalidade por nível — sua Vitalidade máxima é sempre **`10 + (3 × Corpo permanente)`** mais os bônus de talentos como *Vigor*. Ao subir de nível (Capítulo 8), você testa a evolução de cada atributo com o dado correspondente da sua classe e rola **1d20** na sua tabela de progressão exclusiva. Cada classe tem a sua própria tabela, e **todos os talentos dela estão dentro dela** — nada fica de fora. Se a entrada sorteada já estiver no teto (por exemplo, *Especialização em Dano* no `+3` ou *Primor* no limite por Forma), role novamente até obter um resultado válido. O nível máximo é **10**.
 
 **Armas:** qualquer personagem usa qualquer arma. Não existe treino de arma nem categoria que libere ou restrinja o uso: o que define o ataque é o **atributo regente** da arma, escolhido pelo jogador a cada golpe (Capítulos 1 e 5).
 
@@ -44,7 +40,7 @@ Guerreiro versátil, protetor dos aliados e mestre da adaptação em combate. O 
 - **Proteger:** quando um aliado adjacente sofre um ataque, você pode gastar sua reação para impor Desvantagem nesse ataque.
 - **Versatilidade Marcial:** você pode usar Corpo ou Instinto como atributo regente de qualquer arma corpo a corpo, à sua escolha a cada ataque.
 - **Armadura Familiar:** você ignora 1 ponto de exigência de Corpo em armaduras e escudos **e recebe `+1` RD quando usa armadura**.
-- **Escudo Pesado:** você pode usar o **escudo pesado** (`+2` Esquiva) — é o único que pode.
+- **Escudo Pesado:** você pode usar o **escudo pesado** (`+2` Esquiva) — além de você, só o Arauto o empunha.
 - **Ambidestria:** ao lutar com duas armas de uma mão, você faz o segundo ataque sem Desvantagem e sem perder sua reação.
 - **Resiliência Marcial:** gastando 1 ponto de Moral, você pode rerrolar um ataque que tenha falhado (deve aceitar o novo resultado).
 
@@ -55,17 +51,13 @@ Guerreiro versátil, protetor dos aliados e mestre da adaptação em combate. O 
 | 1–3 | Vigor | +4 Vitalidade máxima. |
 | 4–6 | Especialização em Dano | +1 de dano com um tipo de arma — Corte, Perfuração ou Contusão (cumulativo até +3 por tipo). |
 | 7–9 | Especialização em Ataque | +1 de ataque com um tipo de arma — Corte, Perfuração ou Contusão (cumulativo até +3 por tipo). |
-| 10–12 | Treino Intensivo | Realize 1 teste extra de evolução de atributo usando o dado da classe. |
-| 13–15 | Golpe Poderoso | +1 de dano com armas de duas mãos (cumulativo até +2). |
-| 16–17 | Segundo Fôlego | 1× por descanso completo, recupera `1d6` de Vitalidade (gasta uma ação). |
-| 18–20 | Talento de Classe | Escolha um talento exclusivo da lista abaixo. |
-
-**Talentos de Classe do Combatente:**
-
-- **Com Tudo:** o primeiro ataque que você acerta contra um oponente que ainda não sofreu dano neste combate dobra os dados de dano da arma.
-- **Intimidar:** o primeiro ataque de cada oponente contra você em um combate é feito com Desvantagem.
-- **Comandante de Campo:** uma vez por descanso completo, você pode usar uma ação para conceder Vantagem no próximo ataque de todos os aliados que possam ouvi-lo.
-- **Eficiente:** sempre que rolar `1` no dado de dano da sua arma, considere o valor máximo do dado.
+| 10–11 | Treino Intensivo | Realize 1 teste extra de evolução de atributo usando o dado da classe. |
+| 12–13 | Golpe Poderoso | +1 de dano com armas de duas mãos (cumulativo até +2). |
+| 14–15 | Segundo Fôlego | 1× por descanso completo, recupera `1d6` de Vitalidade (gasta uma reação). |
+| 16–17 | Com Tudo | O primeiro ataque que você acerta contra um oponente que ainda não sofreu dano neste combate dobra os dados de dano da arma. |
+| 18 | Intimidar | O primeiro ataque de cada oponente contra você em um combate é feito com Desvantagem. |
+| 19 | Comandante de Campo | Uma vez por descanso completo, use uma ação para conceder Vantagem no próximo ataque de todos os aliados que possam ouvi-lo. |
+| 20 | Eficiente | Sempre que rolar `1` no dado de dano da sua arma, considere o valor máximo do dado. |
 
 ---
 
@@ -98,19 +90,15 @@ Aventureiro ágil, furtivo e oportunista. O Ladino domina as sombras, os mecanis
 | --- | --- | --- |
 | 1–3 | Vigor | +3 Vitalidade máxima. |
 | 4–6 | Especialização em Dano | +1 de dano com armas que usem Instinto (cumulativo até +3). |
-| 7–9 | Especialização em Ataque | +1 de ataque com armas que usem Instinto (cumulativo até +3). |
-| 10–12 | Treino Intensivo | Realize 1 teste extra de evolução de atributo usando o dado da classe. |
-| 13–14 | Nova Proficiência | Ganhe proficiência em uma ferramenta ou idioma (à escolha). |
-| 15–16 | Mobilidade | Você pode se desengajar sem gastar a ação, 1× por combate. |
-| 17–18 | Vigor | +3 Vitalidade máxima. |
-| 19–20 | Talento de Classe | Escolha um talento exclusivo da lista abaixo. |
-
-**Talentos de Classe do Ladino:**
-
-- **Assassino Silencioso:** ao atacar um oponente surpreso, o ataque acerta com dano maximizado (como um Triunfo de dano, sem o efeito narrativo extra).
-- **Veneno Rápido:** você pode aplicar veneno a uma arma usando sua reação, e o veneno dura 2 ataques bem-sucedidos em vez de 1.
-- **Dano de Precisão:** se optar por não se mover no turno, rola o dano do seu ataque à distância com Vantagem.
-- **Recarga Rápida:** você pode usar sua reação para recarregar uma besta.
+| 7–8 | Especialização em Ataque | +1 de ataque com armas que usem Instinto (cumulativo até +3). |
+| 9–10 | Treino Intensivo | Realize 1 teste extra de evolução de atributo usando o dado da classe. |
+| 11–12 | Nova Proficiência | Ganhe proficiência em uma ferramenta ou idioma (à escolha). |
+| 13 | Mobilidade | Você pode se desengajar sem gastar a ação, 1× por combate. |
+| 14–15 | Vigor | +3 Vitalidade máxima. |
+| 16–17 | Assassino Silencioso | Ao atacar um oponente surpreso, o ataque acerta com dano maximizado (como um Triunfo de dano, sem o efeito narrativo extra). |
+| 18 | Veneno Rápido | Você pode aplicar veneno a uma arma usando sua reação, e o veneno dura 2 ataques bem-sucedidos em vez de 1. |
+| 19 | Dano de Precisão | Se optar por não se mover no turno, rola o dano do seu ataque à distância com Vantagem. |
+| 20 | Recarga Rápida | Você pode usar sua reação para recarregar uma besta. |
 
 **Fronteira com o Especialista:** o Ladino é o arquétipo de **Instinto** — furtividade, precisão, armadilhas e combate furtivo. **Alquimia, medicina e reparos são território do Especialista**; a progressão do Ladino não invade essas ferramentas.
 
@@ -145,18 +133,14 @@ Erudito pragmático, alquimista, médico de campanha e estrategista. O Especiali
 | --- | --- | --- |
 | 1–3 | Vigor | +3 Vitalidade máxima. |
 | 4–6 | Especialização em Dano | +1 de dano com armas que usem Mente ou com venenos que você preparar (cumulativo até +3). |
-| 7–9 | Especialização em Ataque | +1 de ataque com armas que usem Mente (cumulativo até +3). |
-| 10–13 | Treino Intensivo | Realize 1 teste extra de evolução de atributo usando o dado da classe. |
-| 14–16 | Nova Proficiência | Ganhe proficiência em uma ferramenta ou idioma (à escolha). |
-| 17–18 | Mente Preparada | Ganhe Vantagem em salvaguardas de Mente ou Moral (à escolha; pode pegar uma vez para cada). |
-| 19–20 | Talento de Classe | Escolha um talento exclusivo da lista abaixo. |
-
-**Talentos de Classe do Especialista:**
-
-- **Médico de Guerra:** ao prestar apoio médico após o combate (Capítulo 6), você garante sucesso automático na salvaguarda de sobrevivência se o aliado tiver apenas 1 ponto de ferimento; com mais ferimentos, ele rola com Vantagem e `+2`.
-- **Dose Dupla:** sempre que obtiver sucesso no preparo alquímico durante um descanso longo, produz 2 doses em vez de 1 (ou 3 doses em caso de Triunfo).
-- **Plano de Contingência:** uma vez por sessão, você pode fazer uma **Intervenção Narrativa** (Capítulo 8) sem gastar 1 ponto de Moral.
-- **Ponto Fraco:** uma vez por combate, ao acertar um ataque usando Mente, o golpe ignora completamente a RD do alvo.
+| 7–8 | Especialização em Ataque | +1 de ataque com armas que usem Mente (cumulativo até +3). |
+| 9–10 | Treino Intensivo | Realize 1 teste extra de evolução de atributo usando o dado da classe. |
+| 11–12 | Nova Proficiência | Ganhe proficiência em uma ferramenta ou idioma (à escolha). |
+| 13–14 | Mente Preparada | Ganhe Vantagem em salvaguardas de Mente ou Moral (à escolha; pode pegar uma vez para cada). |
+| 15–16 | Médico de Guerra | Ao prestar apoio médico após o combate (Capítulo 6), garante sucesso automático na salvaguarda de sobrevivência se o aliado tiver apenas 1 ponto de ferimento; com mais ferimentos, ele rola com Vantagem e `+2`. |
+| 17–18 | Dose Dupla | Sempre que obtiver sucesso no preparo alquímico durante um descanso longo, produz 2 doses em vez de 1 (ou 3 em caso de Triunfo). |
+| 19 | Plano de Contingência | Uma vez por sessão, você pode fazer uma **Intervenção Narrativa** (Capítulo 8) sem gastar 1 ponto de Moral. |
+| 20 | Ponto Fraco | Uma vez por combate, ao acertar um ataque usando Mente, o golpe ignora completamente a RD do alvo. |
 
 **Fronteira com o Ladino:** o Especialista é a classe **não mágica de Mente** — conhecimento, alquimia, medicina, reparos, persuasão e apoio. **Furtividade, armadilhas e assassinato são território do Ladino**; a progressão do Especialista não concede Ladinagem/Armadilhas.
 
@@ -195,14 +179,10 @@ Estudioso da magia. O Arcanista não venera a magia — ele a compreende, regist
 | 7–9 | Treino Intensivo | Realize 1 teste extra de evolução de atributo usando o dado da classe. |
 | 10–11 | Nova Proficiência | Ganhe proficiência em uma ferramenta técnica (Alquimia, Reparos ou Medicina) ou em um idioma. |
 | 12–16 | Primor | Escolha: adquirir **fluência** em uma nova Forma ou receber `+1` permanente em conjuração de uma Forma em que já é fluente (máximo +3 por Forma). |
-| 17–18 | Mente Fortificada | Você tem Vantagem em salvaguardas de Mente contra efeitos mágicos (se já possuir, recebe `+1` em todas as salvaguardas de Mente). |
-| 19–20 | Talento de Classe | Escolha um talento exclusivo da lista abaixo. |
-
-**Talentos de Classe do Arcanista:**
-
-- **Resiliência Arcanista:** se errar um teste de conjuração por até 2 pontos, não perde Mente.
-- **Canalizador Arcano:** gaste `1d4` de Vitalidade para reduzir a CD de uma magia em 2 (uma vez por conjuração).
-- **Foco Arcano:** gastando 1 ponto de Moral, você pode rerrolar um teste de conjuração que tenha falhado (deve aceitar o novo resultado).
+| 17 | Mente Fortificada | Você tem Vantagem em salvaguardas de Mente contra efeitos mágicos (se já possuir, recebe `+1` em todas as salvaguardas de Mente). |
+| 18 | Resiliência Arcanista | Se errar um teste de conjuração por até 2 pontos, não perde Mente. |
+| 19 | Canalizador Arcano | Gaste `1d4` de Vitalidade para reduzir a CD de uma magia em 2 (uma vez por conjuração). |
+| 20 | Foco Arcano | Gastando 1 ponto de Moral, você pode rerrolar um teste de conjuração que tenha falhado (deve aceitar o novo resultado). |
 
 ---
 
@@ -214,13 +194,13 @@ Estudioso da magia. O Arcanista não venera a magia — ele a compreende, regist
 
 | Frente | O Arauto fica | O que ele **não** tem |
 | --- | --- | --- |
-| **Combate** | **abaixo do Combatente** | `1d12` com Vantagem em Corpo, *Armadura Familiar*, *Escudo Pesado*, *Ambidestria*, *Proteger* e a base de Esquiva 9 |
+| **Combate** | **abaixo do Combatente** | `1d12` com Vantagem em Corpo, *Armadura Familiar*, *Ambidestria*, *Proteger* e a base de Esquiva 9 |
 | **Magia** | **abaixo do Arcanista** | `1d12` com Vantagem em Mente, o **teto de `+3` de Primor por Forma**, mais entradas de *Nova Magia*/*Primor* na tabela e a recuperação total de Mente em 8 horas |
-| **O que ele tem** | `+4` de *Vigor* e *Especialização em Ataque* **na tabela**, e a **maior Moral Base do jogo** (`+2` pela *Devoção*) | — |
+| **O que ele tem** | `+4` de *Vigor* e *Especialização em Ataque* **na tabela**, o **escudo pesado** (que divide com o Combatente) e a **maior Moral Base do jogo** (`+2` pela *Devoção*) | — |
 
 *Por que a magia fica abaixo:* o Arcanista soma **Mente + Primor** e refina a Arte até `+3` por Forma; o Arauto soma **Moral + Primor**, com **`+1` por Forma**. E a Moral é **recurso compartilhado** — cada ponto gasto em magia é um ponto que falta em salvaguarda contra medo, teste de sorte e Intervenção Narrativa —, voltando **1 por descanso completo**, enquanto a Mente do Arcanista volta inteira em 8 horas. A magia do Arauto é mais **estreita, mais lenta e mais cara**; em troca, ele tem corpo para brigar.
 
-*E o combate?* O Arauto luta com `1d8` em Corpo e Instinto, Esquiva base 8 e uma arma; o Combatente tem `1d12` com Vantagem em Corpo, base 9, *Armadura Familiar*, *Escudo Pesado* e *Ambidestria*. O Arauto compensa com a tabela (*Vigor*, *Especialização em Ataque*) e com a Moral alta — mas não substitui o Combatente na linha de frente.
+*E o combate?* O Arauto luta com `1d8` em Corpo e Instinto, **base de Esquiva 8** e uma arma; mesmo com o **escudo pesado** (`+2`), a base o deixa 1 ponto atrás do Combatente (base 9), e ele não tem *Armadura Familiar*, *Ambidestria* nem *Proteger*. O Arauto compensa com a tabela (*Vigor*, *Especialização em Ataque*) e com a Moral alta — mas não substitui o Combatente na linha de frente.
 
 - **Bônus Inicial:** +1 em Corpo ou Instinto
 - **Vitalidade Máxima:** `10 + (3 × Corpo)` (+ talentos)
@@ -238,6 +218,7 @@ Estudioso da magia. O Arcanista não venera a magia — ele a compreende, regist
 - **Devoção:** sua **Moral Base** soma **`+2`** diretamente à fórmula (`((COR + MEN + INS) ÷ 3) + 2`, arredondado para baixo, teto `8`). Assim, você inicia no Nível 1 com Moral Base **3**, e sua conexão com a fé cresce em harmonia com o equilíbrio dos seus três atributos. Além do descanso completo (que move sua Moral 1 ponto em direção à Base), você pode recuperar ou elevar Moral por atos de devoção (Capítulo 8).
 - **Conexão:** conjura usando `d20 + Moral` (+ bônus de Primor, se houver, **máximo `+1` por Forma**) contra a CD da magia. Falha normal: perde 1 ponto de Moral. Desastre (`1` natural ou margem ≥ 8): perde **2 pontos de Moral no total** (`1` pela falha + `1` adicional pelo Desastre mágico) e o Mestre rola `1d20` de gravidade para a complicação mágica. Triunfo (`20` natural): sucesso automático, `+1` Moral e benefício negociado com teste de Moral (Capítulos 1 e 7). Moral 0 = não pode conjurar normalmente.
 - **Amuleto:** começa com **3 magias registradas** em seu amuleto (das Formas em que tem fluência). Ao conjurar uma magia registrada, rola com **Vantagem**.
+- **Escudo Pesado:** você também pode usar o **escudo pesado** (`+2` Esquiva) — além do Combatente, só o Arauto o empunha; a fé é arma e escudo.
 - **Ouvir o Chamado:** pode fazer um teste de Instinto para sentir a direção e a proximidade daquilo a que serve — um lugar sagrado, um fiel em perigo, uma corrupção contrária à sua fé — recebendo intuições ou presságios a critério do Mestre.
 
 #### Progressão do Arauto (`1d20`)
@@ -250,15 +231,11 @@ Estudioso da magia. O Arcanista não venera a magia — ele a compreende, regist
 | 10–12 | Especialização em Ataque | +1 de ataque com uma arma à sua escolha (cumulativo até +3 na mesma arma). |
 | 13–16 | Primor | Escolha: adquirir **fluência** em uma nova Forma ou receber `+1` permanente em conjuração de uma Forma em que já é fluente. **O Arauto soma no máximo `+1` por Forma** (o Arcanista vai até `+3`). |
 | 17 | Bênção | Aumenta permanentemente sua Moral Base em `+1` (até o teto 8) e recupera `+1` ponto de Moral imediato. |
-| 18–20 | Talento de Classe | Escolha um talento exclusivo da lista abaixo. |
+| 18 | Resiliência Espiritual | Se errar uma magia por até 2 pontos, não perde o ponto de Moral. |
+| 19 | Devoção Duradoura | Uma vez por descanso completo, você pode conjurar uma magia registrada tratando sua Moral como `+1` ponto maior para aquele teste (inclusive acima do teto 8). |
+| 20 | Voz da Terra | Você rola com Vantagem testes de reação com animais e criaturas naturais (Capítulo 8). |
 
-**Leitura da tabela:** ela gasta **35%** em magia (*Nova Magia* + *Primor*), **30%** em combate (*Vigor* + *Especialização em Ataque*) e o resto em crescimento geral (*Treino Intensivo*, *Bênção* e *Talento de Classe*). Nenhum dos dois lados domina — é a definição do híbrido.
-
-**Talentos de Classe do Arauto:**
-
-- **Resiliência Espiritual:** se errar uma magia por até 2 pontos, não perde o ponto de Moral.
-- **Devoção Duradoura:** uma vez por descanso completo, você pode conjurar uma magia registrada tratando sua Moral como `+1` ponto maior para aquele teste (inclusive acima do teto 8).
-- **Voz da Terra:** você rola com Vantagem testes de reação com animais e criaturas naturais (Capítulo 8).
+**Leitura da tabela:** ela gasta **35%** em magia (*Nova Magia* + *Primor*), **30%** em combate (*Vigor* + *Especialização em Ataque*), **15%** nos talentos exclusivos e **20%** em crescimento geral (*Treino Intensivo* e *Bênção*). Nenhum dos dois lados domina — é a definição do híbrido.
 
 ---
 

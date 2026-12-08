@@ -130,7 +130,7 @@ Cada armadura exige um valor mínimo de **Corpo**; se o personagem não atender 
 | **Escudo** | **Bônus Esquiva** | **Quem pode usar** | **Custo** |
 | --- | --- | --- | --- |
 | Leve | +1 | qualquer personagem | 5 po |
-| Pesado | +2 | apenas o **Combatente** (talento *Escudo Pesado*, Capítulo 3) | 18 po |
+| Pesado | +2 | **Combatente** e **Arauto** (talento *Escudo Pesado*, Capítulo 3) | 18 po |
 
 ---
 
