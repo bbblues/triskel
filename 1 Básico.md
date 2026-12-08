@@ -18,11 +18,11 @@ Os dados usados são d4, d6, d8, d10, d12 e d20.
 
 Os atributos são medidos em uma escala de **0 a 8**. O valor do atributo é somado diretamente ao d20 em testes relevantes.
 
-- **Físico (FIS):** força, resistência, vigor, atletismo e capacidade de carga.
-- **Mental (MEN):** astúcia, conhecimento, lógica, persuasão, medicina e disciplina arcana.
-- **Sensorial (SEN):** destreza, coordenação motora, reflexos, furtividade e percepção.
+- **Corpo (COR):** força, resistência, vigor, atletismo e capacidade de carga.
+- **Mente (MEN):** astúcia, conhecimento, lógica, persuasão, medicina e disciplina arcana.
+- **Instinto (INS):** destreza, coordenação motora, reflexos, furtividade e percepção.
 
-Os atributos evoluem conforme o personagem sobe de nível, utilizando o **Dado de Evolução** definido por sua classe (veja os Capítulos 2 e 3). Nenhum atributo pode ultrapassar **8** (ou **6**, caso evolua com `1d6`).
+Os atributos evoluem conforme o personagem sobe de nível, utilizando o **Dado de Evolução** definido por sua classe (veja os Capítulos 2 e 3). Nenhum atributo pode ultrapassar **8**. O **teto natural** de um atributo é o valor máximo do seu Dado de Evolução: um atributo que evolui com `1d6` para em **6**; com `1d8`, `1d10` ou `1d12`, para em **8**.
 
 ---
 
@@ -32,9 +32,9 @@ A **Moral (MOR)** representa força interior, convicção e resiliência espirit
 
 **Moral Base:** é o ponto de equilíbrio natural do personagem, calculado a partir dos valores **permanentes** dos seus três atributos:
 
-> **`Moral Base = (FIS + MEN + SEN) ÷ 3`** *(arredondado para baixo, mínimo **2** e máximo **8**)*
+> **`Moral Base = (COR + MEN + INS) ÷ 3`** *(arredondado para baixo, mínimo **2** e máximo **8**)*
 
-- **Druidas** somam **`+2`** diretamente à fórmula — `((FIS + MEN + SEN) ÷ 3) + 2` (arredondado para baixo, mínimo **2** e teto **8**) — refletindo sua conexão com o sagrado, a natureza ou uma causa.
+- **Druidas** somam **`+2`** diretamente à fórmula — `((COR + MEN + INS) ÷ 3) + 2` (arredondado para baixo, mínimo **2** e teto **8**) — refletindo sua conexão com o sagrado, a natureza ou uma causa.
 - Reduções temporárias de atributos (Fome, Sede, Fadiga ou desgaste mental arcano) **não** alteram a Moral Base.
 - Todo personagem inicia a aventura com sua Moral atual igual à sua Moral Base (**2** para a maioria das classes no Nível 1; **3** para Druidas).
 
@@ -48,15 +48,16 @@ Quando a Moral atinge **0**, todos os testes de Moral são feitos com **Desvanta
 
 ### 1.4 Proficiência e Antecedentes
 
-Em Triskel não existem listas de perícias. A competência de um personagem em tarefas específicas é definida por **Proficiência** e por seus **Antecedentes** — a **Origem** (o povo) e a **Ocupação** (o ofício).
+Em Triskel não existem listas de perícias nem bônus numéricos por tarefa. Competência é **Vantagem**, não `+2`. O que define o que um personagem sabe fazer é o **treino** — e as três camadas que o concedem: a **Classe**, a **Origem** e a **Ocupação**. A Origem e a Ocupação formam os **Antecedentes**.
 
-- **Ações Comuns:** qualquer personagem tenta normalmente (`d20 + Atributo`).
-- **Ações Especializadas (sem Proficiência):** certas atividades técnicas ou marciais — como empunhar armas complexas, conjurar uma Forma fora do seu domínio, operar kits especializados (Alquimia, Ladinagem, Armadilhas, Reparos) ou realizar procedimentos avançados — são naturalmente feitas com **Desvantagem** por quem não possui treinamento.
-- **Proficiência:** concedida pela classe (armas, ferramentas e Formas) ou pelos Antecedentes (ferramentas e idiomas), e detalhada no Capítulo 4. Ter proficiência em uma arma, ferramenta ou Forma **elimina a Desvantagem natural**, permitindo rolar normalmente. Quando uma classe possui **Domínio** sobre uma área específica, ela concede **Vantagem** na rolagem.
-- **Origem:** o povo do personagem (Capítulo 2). Concede **1 idioma**, **1 proficiência de ferramenta ou idioma extra** e **1–2 traços** ligados ao corpo e à cultura do povo. A Origem pode remover uma Desvantagem natural em tarefas claramente culturais (a critério do Mestre), mas **não concede proficiência de arma nem bônus em jogadas de ataque ou testes de conjuração**.
-- **Ocupação:** o ofício exercido antes da aventura (ex.: *Ferreiro, Batedor, Escriba, Marinheiro*). Concede **1 proficiência de ferramenta ou idioma extra** e, sempre que o personagem realizar uma tarefa **fora de combate** diretamente ligada ao ofício, o Mestre pode remover uma Desvantagem natural ou conceder **Vantagem**. A Ocupação não concede bônus em jogadas de ataque nem em testes de conjuração.
-- **Armas:** a proficiência de arma vem **sempre da classe**; Origem e Ocupação não a concedem.
-- **Um Domínio por vez:** se uma tarefa puder ser resolvida por mais de um Domínio, Origem ou Ocupação, aplique apenas **um** (o mais específico).
+- **Testes comuns — normal para todos:** escalar, nadar, saltar, andar furtivamente, rastrear, montar acampamento, cozinhar, perceber o ambiente ou convencer alguém é `d20 + Atributo`, sem penalidade.
+- **Treinado — Vantagem:** se o personagem tem proficiência naquela atividade, ferramenta ou ofício, rola com **Vantagem**. O treino não libera a ação; ele melhora o resultado. Fora da magia, **não existe "sem proficiência = Desvantagem"**.
+- **Ferramentas e tarefas técnicas:** algumas tarefas exigem um kit (Alquimia, Ladinagem, Armadilhas, Medicina, Reparos). Sem o kit, a tarefa não pode ser tentada; com o kit e sem treino, rola-se normal; com o kit e treino, com **Vantagem** (Seção 4.3).
+- **Armas — todas, para todos:** não há proficiência de arma nem categoria que libere ou restrinja o uso. Qualquer personagem empunha qualquer arma do Capítulo 5. Cada arma tem um ou mais **atributos regentes** — a adaga, por exemplo, pode ser usada com **Mente** ou **Instinto**. O jogador escolhe, a cada ataque, qual atributo regente usar; o dano soma o atributo escolhido. Cabe ao jogador decidir o que funciona melhor com o personagem, não à classe.
+- **Magia — exclusiva de Arcanista e Druida:** as magias pertencem a **Formas**. Se o conjurador é **fluente** na Forma, conjura sem penalidade; se **não é fluente**, conjura com **Desvantagem** (e não soma Primor). Magia registrada no grimório/amuleto continua dando **Vantagem** (Capítulo 7). Nenhuma outra classe conjura.
+- **Origem — escolhida:** o povo do personagem. O jogador escolhe e recebe o que aquela Origem traz — hoje **1 idioma**, **1 proficiência de ferramenta ou idioma** e **1–2 traços** (Capítulo 2). A Origem não concede bônus de atributo, treino de arma nem conjuração.
+- **Ocupação — sorteada:** o ofício exercido antes da aventura. O jogador **rola `1d12`** na tabela do Capítulo 2 e recebe o que aquela Ocupação trouxer. **Os bônus de Ocupação ainda não foram desenvolvidos** e ficam em branco por enquanto; a tabela do Capítulo 2 é provisória.
+- **Um bônus por vez:** se Classe, Origem e Ocupação cobrirem a mesma tarefa, aplique apenas uma **Vantagem** (a mais específica). Vantagens não se acumulam (Seção 1.1).
 
 ---
 
@@ -79,7 +80,7 @@ Para tarefas mundanas triviais (CD inferior a 12), o personagem obtém **sucesso
 
 #### Testes Sociais (Lábia)
 
-Convencer, blefar ou negociar é um teste de **Mental** (`d20 + Mental`) contra a **receptividade** do NPC. (Intimidação usa a mesma estrutura, mas o Mestre pode pedir **Físico** ou **Moral** em vez de Mental.) A receptividade é a CD base da conversa: o Mestre define pela narrativa (um guarda hostil pode ser 18; um aliado, 9) ou, quando estiver em dúvida, rola **3d6** (3–18). Como referência: 3–6 prestativo, 7–9 amigável, 10–12 neutro, 13–15 desconfiado, 16–18 hostil.
+Convencer, blefar ou negociar é um teste de **Mente** (`d20 + Mente`) contra a **receptividade** do NPC. (Intimidação usa a mesma estrutura, mas o Mestre pode pedir **Corpo** ou **Moral** em vez de Mente.) A receptividade é a CD base da conversa: o Mestre define pela narrativa (um guarda hostil pode ser 18; um aliado, 9) ou, quando estiver em dúvida, rola **3d6** (3–18). Como referência: 3–6 prestativo, 7–9 amigável, 10–12 neutro, 13–15 desconfiado, 16–18 hostil.
 
 **O argumento define o ajuste.** O jogador descreve o que diz; o Mestre avalia o argumento e ajusta a CD:
 
@@ -91,7 +92,7 @@ Convencer, blefar ou negociar é um teste de **Mental** (`d20 + Mental`) contra 
 | Fraco (vago, repetido, sem relação com o NPC) | +2 |
 | Ofensivo ou absurdo | +4 ou falha automática |
 
-*Exemplo:* um NPC hostil com receptividade 18 ouve um argumento bom (–4): a CD cai para 14. Um argumento excelente (–5) cai para 13. O jogador rola `d20 + Mental`; se igualar ou superar, o NPC cede — total ou parcialmente, conforme a proposta.
+*Exemplo:* um NPC hostil com receptividade 18 ouve um argumento bom (–4): a CD cai para 14. Um argumento excelente (–5) cai para 13. O jogador rola `d20 + Mente`; se igualar ou superar, o NPC cede — total ou parcialmente, conforme a proposta.
 
 **Sem rolagem quando não há incerteza:** um argumento irrefutável não exige teste; um argumento absurdo falha automaticamente. A rolagem só existe quando o resultado é incerto.
 
@@ -103,21 +104,21 @@ Convencer, blefar ou negociar é um teste de **Mental** (`d20 + Mental`) contra 
 
 Uma salvaguarda é um teste especial para resistir a efeitos nocivos ou perceber perigos. A CD é definida pelo Mestre ou pelo efeito que a desencadeou.
 
-- **Salvaguarda de Físico (`d20 + Físico`):** venenos, doenças, fadiga, sangramento, sobrevivência a ferimentos.
-- **Salvaguarda de Mental (`d20 + Mental`):** confusão, controle mental, ilusões, sobrecarga psíquica.
-- **Salvaguarda de Sensorial (`d20 + Sensorial`):** surpresas, armadilhas, esquiva de magias de área, ofuscamento, desequilíbrio, percepção.
+- **Salvaguarda de Corpo (`d20 + Corpo`):** venenos, doenças, fadiga, sangramento, sobrevivência a ferimentos.
+- **Salvaguarda de Mente (`d20 + Mente`):** confusão, controle mental, ilusões, sobrecarga psíquica.
+- **Salvaguarda de Instinto (`d20 + Instinto`):** surpresas, armadilhas, esquiva de magias de área, ofuscamento, desequilíbrio, percepção.
 - **Salvaguarda de Moral (`d20 + Moral`):** medo, desespero, intimidação, efeitos de terror. Com Moral 0, rola-se com Desvantagem.
 
 #### Percepção: indícios, não conclusões
 
-Perceber é um teste dos **sentidos**, não um teste de "detectar armadilha" ou "detectar passagem secreta". O teste de Sensorial (ou a salvaguarda passiva) revela **algo fora do lugar** — um arranhão no chão, uma corda que não deveria estar ali, um odor de óleo, uma corrente de ar, uma pedra gasta. O que esse indício significa é conclusão do **jogador**, não do dado.
+Perceber é um teste dos **sentidos**, não um teste de "detectar armadilha" ou "detectar passagem secreta". O teste de Instinto (ou a salvaguarda passiva) revela **algo fora do lugar** — um arranhão no chão, uma corda que não deveria estar ali, um odor de óleo, uma corrente de ar, uma pedra gasta. O que esse indício significa é conclusão do **jogador**, não do dado.
 
-- **Percepção passiva:** o Mestre conduz as salvaguardas de Sensorial de forma **passiva e secreta**. Jogadores **nunca** pedem um teste de percepção. Se a situação estiver ligada a uma especialidade da classe, da Origem ou da Ocupação, o Mestre concede **Vantagem**. Em caso de sucesso, o Mestre descreve **pistas sensoriais**, não a conclusão.
-- **Armadilhas:** perceber o indício é uma salvaguarda de Sensorial. Desarmar uma armadilha já identificada exige um teste de **Sensorial** (ou **Mental**, a critério do Mestre) com CD pela complexidade; sem **Kit de Ladinagem** ou proficiência adequada, o teste sofre **Desvantagem**.
+- **Percepção passiva:** o Mestre conduz as salvaguardas de Instinto de forma **passiva e secreta**. Jogadores **nunca** pedem um teste de percepção. Se a situação estiver ligada a uma especialidade da classe, da Origem ou da Ocupação, o Mestre concede **Vantagem**. Em caso de sucesso, o Mestre descreve **pistas sensoriais**, não a conclusão.
+- **Armadilhas:** perceber o indício é uma salvaguarda de Instinto. Desarmar uma armadilha já identificada exige um teste de **Instinto** (ou **Mente**, a critério do Mestre) com CD pela complexidade; sem **Kit de Ladinagem**, a tarefa não pode ser tentada; com o kit, rola-se normal; com treino em Ladinagem, **Vantagem**.
 - **Passagens secretas:** o teste pode revelar a corrente de ar, a fresta ou o desgaste na parede; não revela "há uma passagem atrás desta parede". Investigar o indício (empurrar a parede, puxar a alavanca, seguir a corrente) é uma ação declarada pelo jogador; o Mestre decide se exige teste e qual.
 - **Não existe teste ativo para "procurar armadilhas" ou "procurar passagens secretas".** O jogador descreve o que faz com o indício; o Mestre arbitra a consequência.
 
-*Exemplo:* o Mestre descreve um arranhão no chão; o jogador decide segui-lo até a parede; o Mestre pede um teste de Mental para encontrar o mecanismo.
+*Exemplo:* o Mestre descreve um arranhão no chão; o jogador decide segui-lo até a parede; o Mestre pede um teste de Mente para encontrar o mecanismo.
 
 ---
 
@@ -137,7 +138,7 @@ Quando um **20 natural** (o dado mostra 20) é rolado em qualquer teste, ocorre 
    - **Sucesso:** o benefício adicional se concretiza.
    - **Falha:** o benefício adicional não acontece, mas o sucesso automático da ação original e o **`+1 ponto de Moral`** permanecem garantidos (sem nenhuma penalidade).
 
-*Exemplo:* um personagem rola `20` em um teste de Mental para decifrar inscrições antigas. Primeiro sobe `+1` na Moral (indo de `2` para `3`) e propõe descobrir uma passagem secreta escondida nas runas. O Mestre avalia como improvável e define `CD 18`. O jogador acha arriscado e faz uma revisão: propõe encontrar uma pista sobre um item de valor escondido naquele local. O Mestre define `CD 14`. O jogador aceita, rola `d20 + 3`, tira `15` e encontra a pista — uma marca discreta que indica onde o item foi guardado.
+*Exemplo:* um personagem rola `20` em um teste de Mente para decifrar inscrições antigas. Primeiro sobe `+1` na Moral (indo de `2` para `3`) e propõe descobrir uma passagem secreta escondida nas runas. O Mestre avalia como improvável e define `CD 18`. O jogador acha arriscado e faz uma revisão: propõe encontrar uma pista sobre um item de valor escondido naquele local. O Mestre define `CD 14`. O jogador aceita, rola `d20 + 3`, tira `15` e encontra a pista — uma marca discreta que indica onde o item foi guardado.
 
 #### Desastre (1 natural)
 

@@ -23,20 +23,20 @@ Toda tentativa de conjurar uma magia segue quatro passos:
 1. **O jogador descreve o efeito desejado** dentro dos limites de sua tradição.
 2. **O Mestre define a CD** (entre 8 e 21, conforme a Seção 7.6). O jogador pode **aceitar ou desistir**; se desistir, nada acontece e não há custo.
 3. **O jogador realiza o teste de conjuração:** `d20 + Atributo` (+ bônus de *Primor* na Forma, se houver) contra a CD definida.
-   - **Arcanista:** usa **Mental**.
+   - **Arcanista:** usa **Mente**.
    - **Druida:** usa **Moral**.
    - **Magia registrada** (no grimório ou amuleto): rola com **Vantagem**.
-   - **Sem proficiência na Forma:** sofre **Desvantagem** e não soma bônus de Primor.
+   - **Sem fluência na Forma:** sofre **Desvantagem** e não soma bônus de Primor.
 4. **Resolve-se o resultado:**
 
 - **Sucesso:** resultado igual ou superior à CD. A magia se manifesta sem perda de atributo.
-- **Falha normal:** resultado abaixo da CD (margem de falha ≤ 7 e sem `1` natural). A magia dissipa e o conjurador perde **1 ponto do atributo usado** (Mental ou Moral).
-- **Desastre (`1` natural ou margem de falha ≥ 8):** a magia falha e o conjurador sofre o custo de falha **mais** a penalidade de **`–1 ponto de Moral`** pelo Desastre — assim, **Arcanistas** perdem `1 Mental + 1 Moral`, e **Druidas** perdem **`2` pontos de Moral no total** (`1` pela falha + `1` adicional pelo Desastre mágico). Além disso, o Mestre rola **`1d20` de gravidade** (Capítulo 1) para determinar a complicação mágica imediata (explosão arcana, condição adversa, dano ao foco, atração de criaturas, etc.).
+- **Falha normal:** resultado abaixo da CD (margem de falha ≤ 7 e sem `1` natural). A magia dissipa e o conjurador perde **1 ponto do atributo usado** (Mente ou Moral).
+- **Desastre (`1` natural ou margem de falha ≥ 8):** a magia falha e o conjurador sofre o custo de falha **mais** a penalidade de **`–1 ponto de Moral`** pelo Desastre — assim, **Arcanistas** perdem `1 Mente + 1 Moral`, e **Druidas** perdem **`2` pontos de Moral no total** (`1` pela falha + `1` adicional pelo Desastre mágico). Além disso, o Mestre rola **`1d20` de gravidade** (Capítulo 1) para determinar a complicação mágica imediata (explosão arcana, condição adversa, dano ao foco, atração de criaturas, etc.).
 - **Triunfo (`20` natural):** sucesso automático e espetacular. O conjurador ganha imediatamente **`+1 ponto de Moral`** (até o teto `8`) e pode propor um benefício adicional (dano maximizado, duração dobrada, alvo extra, etc.), resolvido com um **teste de Moral** contra a CD definida pelo Mestre (conforme a Seção 1.7).
 
 #### Atributo em 0 e Conjuração Desesperada
 
-- **Mental 0 (Arcanista):** fica **Inconsciente** até recuperar ao menos 1 ponto de Mental.
+- **Mente 0 (Arcanista):** fica **Inconsciente** até recuperar ao menos 1 ponto de Mente.
 - **Moral 0 (Druida):** não pode conjurar normalmente e sofre **Desvantagem** em todos os testes de Moral até recuperar ao menos 1 ponto.
 - **Conjuração desesperada:** com o atributo em 0 (caso consciente), o conjurador pode tentar uma última magia rolando com **Desvantagem**. Se falhar, sofre **`1d6` de dano** (ignora RD) e desmaia imediatamente. Se passar, o efeito ocorre e ele desmaia logo em seguida.
 
@@ -46,7 +46,7 @@ Em combate ou perigo iminente, sofrer dano, cair ou sofrer interrupção brusca 
 
 #### Recuperação de Atributos Mágicos
 
-- **Arcanista (Mental):** 4 horas de sono recupera 1 ponto; 8 horas de sono completo recupera todos os pontos perdidos (se sem Sede).
+- **Arcanista (Mente):** 4 horas de sono recupera 1 ponto; 8 horas de sono completo recupera todos os pontos perdidos (se sem Sede).
 - **Druida (Moral):** segue a regra geral da Moral — cada descanso completo (8 horas) move sua Moral **1 ponto em direção à sua Moral Base** (que recebe `+2` pela Devoção, teto `8`); atos significativos de devoção e equilíbrio natural podem recuperar ou elevar pontos adicionais, a critério do Mestre.
 
 ---
@@ -56,8 +56,8 @@ Em combate ou perigo iminente, sofrer dano, cair ou sofrer interrupção brusca 
 As sete **Formas** definem os domínios de efeitos mágicos (detalhadas no Capítulo 4):
 **Elemental**, **Vital**, **Carne**, **Mística**, **Mental**, **Ilusória** e **Profana**.
 
-- **Arcanistas e Druidas** começam proficientes em **2 Formas**. Podem improvisar efeitos fora delas com **Desvantagem**.
-- Ao subir de nível, conjuradores podem adquirir proficiência em novas Formas ou somar **`+1` cumulativo** (máximo `+3` por Forma) em uma Forma que já dominam através de *Primor*.
+- **Arcanistas e Druidas** começam **fluentes** em **2 Formas**. Podem improvisar efeitos fora delas com **Desvantagem**.
+- Ao subir de nível, conjuradores podem adquirir **fluência** em novas Formas ou somar **`+1` cumulativo** (máximo `+3` por Forma) em uma Forma em que já são fluentes através de *Primor*.
 
 ---
 
@@ -82,7 +82,7 @@ Um ritual é uma versão demorada e meticulosa de uma magia, realizada fora de c
 - **Interrupção:** qualquer ataque ou interrupção brusca quebra a concentração e faz o ritual falhar automaticamente (conta como falha normal para perda de atributo).
 - **Falha em ritual:** indica que o conjurador não consegue realizar aquele efeito naquelas condições; precisa alterar o contexto (local, momento ou preparo) para tentar novamente. Um Desastre em ritual aplica normalmente as perdas de atributo/Moral e a rolagem de `1d20` de gravidade do Mestre.
 - **Benefícios:**
-  - **Arcanista:** pode conjurar uma magia de uma Forma que **não domina** sem sofrer Desvantagem.
+  - **Arcanista:** pode conjurar uma magia de uma Forma em que **não tem fluência** sem sofrer Desvantagem.
   - **Druida:** recebe **Vantagem** no teste de conjuração (mesmo para magias não registradas no amuleto).
 
 ---
@@ -102,11 +102,11 @@ Um ritual é uma versão demorada e meticulosa de uma magia, realizada fora de c
 | 5d6 | 18 |
 | 6d6 | 20 |
 
-**Resistência a dano mágico:** dano mágico ignora RD física comum, mas qualquer criatura atingida por uma magia de dano direto ou em área tem direito a uma **salvaguarda de Sensorial** (ou Físico, para efeitos necróticos/venenosos) contra a **CD da magia** para sofrer apenas **metade do dano** (arredondado para baixo).
+**Resistência a dano mágico:** dano mágico ignora RD física comum, mas qualquer criatura atingida por uma magia de dano direto ou em área tem direito a uma **salvaguarda de Instinto** (ou Corpo, para efeitos necróticos/venenosos) contra a **CD da magia** para sofrer apenas **metade do dano** (arredondado para baixo).
 
 #### Condições
 
-A duração base de qualquer condição mágica é **`1d4` rodadas**; aumentar o dado de duração (`1d6`, `1d8`, `1d10`, `1d12`) soma `+2` na CD por passo. Toda magia de controle permite **salvaguarda** (Físico, Mental ou Moral, conforme o efeito) com **CD igual à CD da magia**.
+A duração base de qualquer condição mágica é **`1d4` rodadas**; aumentar o dado de duração (`1d6`, `1d8`, `1d10`, `1d12`) soma `+2` na CD por passo. Toda magia de controle permite **salvaguarda** (Corpo, Mente ou Moral, conforme o efeito) com **CD igual à CD da magia**.
 
 | **Condição** | **CD Base** |
 | --- | --- |
@@ -136,13 +136,13 @@ Para impor condições em múltiplas criaturas, use a **Vitalidade somada** dos 
 
 | **Forma** | **Magia** | **Efeito** | **CD** |
 | --- | --- | --- | --- |
-| **Elemental** | Labareda | 1d6 de dano de fogo em um alvo (salv. SEN metade). | 10 |
-| | Bola de Fogo | 2d6 de dano de fogo distribuídos em raio de 3m (salv. SEN metade). | 12 |
-| | Raio Flamejante | 4d6 de dano de fogo em um alvo (salv. SEN metade). | 16 |
+| **Elemental** | Labareda | 1d6 de dano de fogo em um alvo (salv. INS metade). | 10 |
+| | Bola de Fogo | 2d6 de dano de fogo distribuídos em raio de 3m (salv. INS metade). | 12 |
+| | Raio Flamejante | 4d6 de dano de fogo em um alvo (salv. INS metade). | 16 |
 | | Escudo de Gelo | Concede +1 RD por 1d4 rodadas. | 12 |
 | **Vital** | Toque Restaurador | Cura 1d6 de Vitalidade. | 10 |
-| | Enxame de Espinhos | Causa 1d6 de dano por rodada por 2 rodadas (salv. SEN metade). | 12 |
-| | Acanto Enredador | Alvo fica **Preso** por 1d4 rodadas (salv. FIS CD 14). | 14 |
+| | Enxame de Espinhos | Causa 1d6 de dano por rodada por 2 rodadas (salv. INS metade). | 12 |
+| | Acanto Enredador | Alvo fica **Preso** por 1d4 rodadas (salv. COR CD 14). | 14 |
 | | Pele de Carvalho | Concede +1 RD natural por 10 minutos. | 12 |
 | **Carne** | Diagnóstico | Identifica doença ou veneno pelo toque. | 8 |
 | | Revigorar | Remove 1 ponto de Fadiga. | 10 |
@@ -160,7 +160,7 @@ Para impor condições em múltiplas criaturas, use a **Vitalidade somada** dos 
 | | Manto de Sombras | Concede Vantagem em furtividade por 10 minutos. | 10 |
 | | Véu de Invisibilidade | Torna o conjurador **Invisível** por 1 rodada. | 14 |
 | | Muro Ilusório | Cria ilusão de muro sólido por 10 minutos. | 14 |
-| **Profana** | Sopro do Túmulo | 1d6 de dano necrótico (salv. FIS metade). | 10 |
+| **Profana** | Sopro do Túmulo | 1d6 de dano necrótico (salv. COR metade). | 10 |
 | | Maldição do Aço | Próximo ataque de uma arma tocada causa +1d6 de dano necrótico. | 12 |
 | | Comando dos Ossos | Anima um esqueleto que obedece por 1 hora. | 14 |
 | | Portal das Sombras | Invoca um demônio menor para uma tarefa simples (ritual). | 18 |
@@ -171,7 +171,7 @@ Para impor condições em múltiplas criaturas, use a **Vitalidade somada** dos 
 
 Em zonas de magia instável, a magia é imprevisível e hostil:
 
-- **Exposição:** `1d4` de dano (ignora RD) a cada 10 minutos; a cada hora, **salvaguarda de Físico CD 12** ou ganha 1 Fadiga.
+- **Exposição:** `1d4` de dano (ignora RD) a cada 10 minutos; a cada hora, **salvaguarda de Corpo CD 12** ou ganha 1 Fadiga.
 - **Conjuração:** sofre **Desvantagem**. Em **Falha Normal**, além da perda de atributo/Vitalidade, rola `1d6` abaixo; em **Desastre**, sofre **`1d6` de dano adicional** (ignora RD).
 
 | **1d6** | **Fenômeno Aleatório** |
@@ -183,7 +183,7 @@ Em zonas de magia instável, a magia é imprevisível e hostil:
 | 5 | A magia falha, mas o conjurador não perde atributo/Vitalidade. |
 | 6 | O conjurador fica **Atordoado** por 1 rodada. |
 
-**Zona Morta:** qualquer criatura dentro dela sofre **`1d6` de dano por rodada** (ignora RD) e faz **salvaguarda de Físico CD 15** por rodada ou fica **Inconsciente**. Conjurar dentro da zona falha automaticamente.
+**Zona Morta:** qualquer criatura dentro dela sofre **`1d6` de dano por rodada** (ignora RD) e faz **salvaguarda de Corpo CD 15** por rodada ou fica **Inconsciente**. Conjurar dentro da zona falha automaticamente.
 
 ---
 
@@ -201,7 +201,7 @@ Relíquias de uma era perdida, encontradas em **ruínas antigas**, no **mercado 
 | **Amuleto de Proteção** | Incomum | `+1` permanente na Esquiva (não acumula com escudos). |
 | **Adaga Rúnica** | Incomum | `+1` de dano e ignora 1 ponto de RD. |
 | **Capa da Neblina** | Incomum | 1 vez por dia, ação para ficar **Invisível** por 1 rodada. |
-| **Elmo Antigo** | Raro | Visão na penumbra como luz plena e `+1` em salvaguardas de Sensorial contra surpresa. |
+| **Elmo Antigo** | Raro | Visão na penumbra como luz plena e `+1` em salvaguardas de Instinto contra surpresa. |
 | **Cajado de Carvalho** | Raro | Foco druídico; 1 vez por meio descanso, gasta 1 Moral para curar `1d6` Vitalidade. |
 | **Anel de Fogo** | Raro | Lança *Labareda* (CD 10) sem risco de perda de atributo, 1 vez por dia. |
 | **Fragmento Arcano** | Muito Raro | Foco arcano; concede `+2` em conjuração de uma Forma específica e vibra quando há magia próxima. |
@@ -211,6 +211,6 @@ Relíquias de uma era perdida, encontradas em **ruínas antigas**, no **mercado 
 | **Aparato** | **Cargas** | **Efeito** |
 | --- | --- | --- |
 | **Orbe de Luz** | 3 | Projeta luz em raio de 9m por 1 hora. |
-| **Bastão de Vento** | 2 | Rajada em linha reta que derruba criaturas (salv. Físico CD 12). |
+| **Bastão de Vento** | 2 | Rajada em linha reta que derruba criaturas (salv. Corpo CD 12). |
 | **Amuleto de Escudo** | 3 | Reação para ganhar `+2` RD por 1 rodada. |
 | **Globo de Armazenamento** | 1 | Armazena uma magia de até CD 12 para liberar com uma ação depois. |

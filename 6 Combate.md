@@ -23,7 +23,7 @@ O Mestre escolhe o método mais adequado ao início de cada confronto:
 
 - **Iniciativa Narrativa:** a lógica da cena define quem age primeiro (emboscadas, surpresa). O lado com vantagem decide a ordem entre seus membros.
 - **Iniciativa Global:** cada lado escolhe um representante e rola `1d20` sem bônus. O lado maior age primeiro por completo (empate favorece os jogadores). Ideal para combates grandes.
-- **Iniciativa Individual:** cada personagem (e cada grupo de inimigos idênticos) rola `d20 + Sensorial`. Age-se do maior para o menor (empate entre jogador e inimigo favorece o jogador; entre jogadores, eles decidem).
+- **Iniciativa Individual:** cada personagem (e cada grupo de inimigos idênticos) rola `d20 + Instinto`. Age-se do maior para o menor (empate entre jogador e inimigo favorece o jogador; entre jogadores, eles decidem).
 
 ---
 
@@ -77,11 +77,18 @@ Quando esse oponente tentar se aproximar para engajá-lo, o defensor usa sua **r
 
 A **Esquiva** representa a dificuldade de ser atingido em combate e é calculada como:
 
-> **`Esquiva = 8 + Sensorial + Bônus de Escudo`** *(menos eventuais penalidades de armadura/escudo por falta de Físico, conforme o Capítulo 5)*
+> **`Esquiva = Base da Classe + Instinto + Bônus de Escudo`** *(menos `–2` por ponto de Corpo faltante na armadura e no escudo, conforme o Capítulo 5)*
+
+| Classe | Base de Esquiva |
+| --- | --- |
+| **Combatente** | **9** |
+| **Ladino** | **9** |
+| **Druida** | **8** |
+| **Especialista** | **8** |
+| **Arcanista** | **8** |
 
 Exceções e modificadores:
 
-- **Ladino:** recebe `+1` permanente (com armadura de `RD 1` ou menos).
 - **Origens:** aplique os modificadores descritos na Origem. **Pele Densa** (Fomoriano) impõe `–1`; **Pequeno** (Halfling) concede `+1` contra ataques à distância.
 - **Armaduras** **não** aumentam a Esquiva — elas protegem exclusivamente por meio da **RD**.
 
@@ -89,7 +96,9 @@ Exceções e modificadores:
 
 ### 6.10 Ataque e Manobra Desarmar
 
-Um ataque é resolvido com **`d20 + Atributo da arma`** (+ bônus de Especialização, se houver) contra a **Esquiva** do alvo. Sem proficiência na categoria da arma, rola-se com **Desvantagem**.
+Um ataque é resolvido com **`d20 + Atributo regente`** (+ bônus de Especialização, se houver) contra a **Esquiva** do alvo; **igualar ou superar** acerta. O jogador escolhe, entre os atributos regentes listados para a arma (Capítulo 5), qual usa a cada ataque; não há proficiência de arma que libere, restrinja ou penalize o uso.
+
+**Dano mínimo:** um golpe que acerta sempre causa **ao menos 1 ponto de dano**, depois de aplicada a RD (e a contusão).
 
 - **Triunfo (20 natural):** acerta automaticamente, todos os dados de dano da arma são considerados no **valor máximo**, o atacante recebe **`+1` Moral** e pode propor um benefício extra (resolvido com teste de Moral, conforme o Capítulo 1).
 - **Desastre (1 natural):** erra automaticamente, o atacante perde **`1` Moral**, a arma perde **1 ponto de Durabilidade** e o Mestre rola **`1d20`** para definir a gravidade da complicação imediata (Capítulo 1).
@@ -97,11 +106,11 @@ Um ataque é resolvido com **`d20 + Atributo da arma`** (+ bônus de Especializa
 #### Manobra Desarmar
 
 Em vez de causar dano, um personagem engajado pode tentar desarmar o oponente fazendo um **teste com Desvantagem** usando a abordagem escolhida:
-- **Físico:** golpeia a mão ou a arma com força bruta.
-- **Sensorial:** movimento rápido e preciso para desalojar o objeto.
-- **Mental:** finta ou truque sujo para enganar o oponente.
+- **Corpo:** golpeia a mão ou a arma com força bruta.
+- **Instinto:** movimento rápido e preciso para desalojar o objeto.
+- **Mente:** finta ou truque sujo para enganar o oponente.
 
-O resultado do atacante torna-se a **CD** que o defensor precisa igualar ou superar fazendo um teste como se estivesse atacando com a arma que empunha (`d20 + Atributo da arma`):
+O resultado do atacante torna-se a **CD** que o defensor precisa igualar ou superar fazendo um teste como se estivesse atacando com a arma que empunha (`d20 + Atributo regente`):
 - **Defensor passa:** mantém a arma firme.
 - **Defensor falha:** a arma cai no chão (distância Perto). Pegá-la exige uma **ação** e provoca ataques de oportunidade.
 - **Triunfo do atacante:** além de desarmar, a arma voa para distância **Próximo**.
@@ -113,7 +122,7 @@ O resultado do atacante torna-se a **CD** que o defensor precisa igualar ou supe
 
 Quando a Vitalidade chega a **0**, o personagem fica imediatamente **Inconsciente** e recebe **1 ponto de ferimento**. Qualquer dano adicional sofrido enquanto estiver em 0 Vitalidade adiciona outro ponto de ferimento. Cada ponto de ferimento impõe **–1 cumulativo** em todos os testes e no dano causado até que seja completamente curado.
 
-Ao final do combate, o personagem ferido faz uma **salvaguarda de Físico CD 15** (sem aplicar a penalidade de ferimento nesta rolagem):
+Ao final do combate, o personagem ferido faz uma **salvaguarda de Corpo CD 15** (sem aplicar a penalidade de ferimento nesta rolagem):
 - **Falha:** morre devido à gravidade dos ferimentos.
 - **Sucesso:** sobrevive e rola **`1d8`** para cada ponto de ferimento — o resultado é o número de **semanas** que aquele ferimento levará para curar naturalmente.
 
@@ -130,14 +139,14 @@ Existem dois tipos de descanso; qualquer interrupção brusca (como um combate) 
 #### Descanso Completo (8 horas)
 
 - Recupera **toda a Vitalidade** (limitada a 50% do máximo se estiver com **Fome**).
-- Recupera **todos os pontos de Mental e Sensorial** perdidos (desde que sem **Sede**).
+- Recupera **todos os pontos de Mente e Instinto** perdidos (desde que sem **Sede**).
 - Remove **toda a Fadiga**.
 - A **Moral** caminha **1 ponto na direção da Moral Base** (sobe `+1` se estiver abaixo; desce `–1` se estiver acima).
 
 #### Meio Descanso (3 horas)
 
 - Recupera **metade da Vitalidade máxima** (arredondado para cima; ainda sujeito ao teto de 50% com Fome).
-- Recupera **1 ponto de Mental** e **1 ponto de Sensorial** (se sem Sede).
+- Recupera **1 ponto de Mente** e **1 ponto de Instinto** (se sem Sede).
 - Remove **1 ponto de Fadiga** (uma vez por dia).
 - Não altera a Moral.
 
@@ -145,17 +154,17 @@ Existem dois tipos de descanso; qualquer interrupção brusca (como um combate) 
 
 ### 6.13 Condições e Estados
 
-- **Agarrado:** deslocamento torna-se 0. Termina se o agarrador ficar incapacitado ou se o alvo gastar uma ação e vencer um teste oposto de Físico ou Sensorial.
+- **Agarrado:** deslocamento torna-se 0. Termina se o agarrador ficar incapacitado ou se o alvo gastar uma ação e vencer um teste oposto de Corpo ou Instinto.
 - **Amedrontado:** Desvantagem em testes e ataques enquanto a fonte do medo estiver visível; não pode se aproximar voluntariamente dela.
-- **Atordoado:** incapacitado, sem movimento, fala com dificuldade. Falha automaticamente em salvaguardas de Físico e Sensorial; ataques contra ele têm Vantagem.
+- **Atordoado:** incapacitado, sem movimento, fala com dificuldade. Falha automaticamente em salvaguardas de Corpo e Instinto; ataques contra ele têm Vantagem.
 - **Caído:** só se move rastejando até gastar metade do movimento para levantar. Tem Desvantagem nos ataques; ataques corpo a corpo (Perto) contra ele têm Vantagem, e ataques à distância têm Desvantagem.
 - **Cego:** falha automaticamente em testes que exijam visão. Ataques contra ele têm Vantagem; seus ataques têm Desvantagem.
 - **Enfeitiçado:** não pode atacar nem alvejar quem o enfeitiçou com efeitos nocivos. O encantador tem Vantagem em interações sociais contra ele.
 - **Envenenado:** Desvantagem em todas as jogadas de ataque e testes de atributo.
 - **Incapacitado:** não pode realizar ações nem reações.
 - **Invisível:** totalmente oculto à visão normal. Ataques contra ele têm Desvantagem; seus ataques têm Vantagem.
-- **Paralisado:** incapacitado, imóvel e mudo. Falha automaticamente em salvaguardas de Físico e Sensorial; ataques contra ele têm Vantagem e golpes a distância Perto são acertos críticos automáticos (dano maximizado).
-- **Petrificado:** transformado em pedra (peso ×10, não envelhece). Incapacitado, inconsciente, falha em salvaguardas de Físico e Sensorial, possui `RD 10` contra todo dano e imunidade a venenos/doenças.
-- **Inconsciente:** incapacitado, cai no chão, solta o que segura e não percebe o ambiente. Falha em salvaguardas de Físico e Sensorial; ataques contra ele têm Vantagem e golpes corpo a corpo a distância Perto são acertos críticos automáticos (dano maximizado).
-- **Preso (Restringido):** deslocamento 0. Ataques contra ele têm Vantagem; seus ataques e salvaguardas de Sensorial têm Desvantagem.
+- **Paralisado:** incapacitado, imóvel e mudo. Falha automaticamente em salvaguardas de Corpo e Instinto; ataques contra ele têm Vantagem e golpes a distância Perto são acertos críticos automáticos (dano maximizado).
+- **Petrificado:** transformado em pedra (peso ×10, não envelhece). Incapacitado, inconsciente, falha em salvaguardas de Corpo e Instinto, possui `RD 10` contra todo dano e imunidade a venenos/doenças.
+- **Inconsciente:** incapacitado, cai no chão, solta o que segura e não percebe o ambiente. Falha em salvaguardas de Corpo e Instinto; ataques contra ele têm Vantagem e golpes corpo a corpo a distância Perto são acertos críticos automáticos (dano maximizado).
+- **Preso (Restringido):** deslocamento 0. Ataques contra ele têm Vantagem; seus ataques e salvaguardas de Instinto têm Desvantagem.
 - **Surdo:** não ouve e falha automaticamente em testes que dependam de audição.
