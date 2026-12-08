@@ -2,7 +2,7 @@
 
 Sua classe define seu arquétipo, seu papel no grupo, suas proficiências, seus talentos iniciais e os **Dados de Evolução** que regem o crescimento dos seus atributos. Em Triskel, a classe **não define mais o povo**: a **Origem** (Capítulo 2) diz de onde você vem; a **Classe** diz o que você faz. Qualquer Origem pode seguir qualquer Classe.
 
-Neste capítulo estão as cinco classes: **Combatente**, **Ladino**, **Especialista**, **Arcanista** e **Druida**. **Fomoriano** e **Shide** não são classes; são Origens (Capítulo 2).
+Neste capítulo estão as cinco classes: **Combatente**, **Ladino**, **Especialista**, **Arcanista** e **Arauto**. **Fomoriano** e **Shide** não são classes; são Origens (Capítulo 2).
 
 **Visão geral**
 
@@ -12,7 +12,7 @@ Neste capítulo estão as cinco classes: **Combatente**, **Ladino**, **Especiali
 | **Ladino** | +1 INS | Infiltração, precisão, mecanismos | — |
 | **Especialista** | +1 MEN | Inteligência não mágica: conhecimento, alquimia, medicina, reparos | — |
 | **Arcanista** | +1 MEN | Magia por estudo e disciplina | **Mente** |
-| **Druida** | +1 COR ou INS | Magia por fé, devoção e natureza | **Moral** |
+| **Arauto** | +1 COR ou INS | Combate e magia por fé (híbrido) | **Moral** |
 
 **Ladino x Especialista:** o Ladino é o arquétipo de **Instinto** — infiltração, precisão, armadilhas e combate furtivo. O Especialista é a classe **não mágica de Mente** — conhecimento, alquimia, medicina, reparos, persuasão e apoio. As ferramentas não se cruzam na progressão: Ladino fica com **Ladinagem/Armadilhas**; Especialista com **Alquimia/Medicina/Reparos**.
 
@@ -20,7 +20,7 @@ Neste capítulo estão as cinco classes: **Combatente**, **Ladino**, **Especiali
 
 **Armas:** qualquer personagem usa qualquer arma. Não existe treino de arma nem categoria que libere ou restrinja o uso: o que define o ataque é o **atributo regente** da arma, escolhido pelo jogador a cada golpe (Capítulos 1 e 5).
 
-**Magia:** apenas **Arcanista** e **Druida** conjuram. O Arcanista paga **Mente**; o Druida paga **Moral** (Capítulo 7). As demais classes não conjuram.
+**Magia:** apenas **Arcanista** e **Arauto** conjuram. O Arcanista paga **Mente**; o Arauto paga **Moral** (Capítulo 7). As demais classes não conjuram.
 
 ---
 
@@ -206,9 +206,21 @@ Estudioso da magia. O Arcanista não venera a magia — ele a compreende, regist
 
 ---
 
-### 3.5 Druida
+### 3.5 Arauto
 
-Místico que canaliza a magia pela fé, pela devoção e pela sintonia com o mundo natural. Diferentemente dos arcanistas, os druidas não forçam a magia — eles se conectam a ela, e o mundo responde. Alguns são eremitas de floresta; outros servem a ordens druídicas.
+**O híbrido.** O Arauto é a voz de uma fé — um deus, uma causa, um juramento ou a própria ordem viva do mundo — e é a classe que **mistura combate e magia** de propósito. Ele não luta como o Combatente nem conjura como o Arcanista: troca um pouco de cada para ter os dois. É o **meio-termo** entre a lâmina e o grimório.
+
+**O contrato da classe:**
+
+| Frente | O Arauto fica | O que ele **não** tem |
+| --- | --- | --- |
+| **Combate** | **abaixo do Combatente** | `1d12` com Vantagem em Corpo, *Armadura Familiar*, *Escudo Pesado*, *Ambidestria*, *Proteger* e a base de Esquiva 9 |
+| **Magia** | **abaixo do Arcanista** | `1d12` com Vantagem em Mente, o **teto de `+3` de Primor por Forma**, mais entradas de *Nova Magia*/*Primor* na tabela e a recuperação total de Mente em 8 horas |
+| **O que ele tem** | `+4` de *Vigor* e *Especialização em Ataque* **na tabela**, e a **maior Moral Base do jogo** (`+2` pela *Devoção*) | — |
+
+*Por que a magia fica abaixo:* o Arcanista soma **Mente + Primor** e refina a Arte até `+3` por Forma; o Arauto soma **Moral + Primor**, com **`+1` por Forma**. E a Moral é **recurso compartilhado** — cada ponto gasto em magia é um ponto que falta em salvaguarda contra medo, teste de sorte e Intervenção Narrativa —, voltando **1 por descanso completo**, enquanto a Mente do Arcanista volta inteira em 8 horas. A magia do Arauto é mais **estreita, mais lenta e mais cara**; em troca, ele tem corpo para brigar.
+
+*E o combate?* O Arauto luta com `1d8` em Corpo e Instinto, Esquiva base 8 e uma arma; o Combatente tem `1d12` com Vantagem em Corpo, base 9, *Armadura Familiar*, *Escudo Pesado* e *Ambidestria*. O Arauto compensa com a tabela (*Vigor*, *Especialização em Ataque*) e com a Moral alta — mas não substitui o Combatente na linha de frente.
 
 - **Bônus Inicial:** +1 em Corpo ou Instinto
 - **Vitalidade Máxima:** `10 + (3 × Corpo)` (+ talentos)
@@ -217,18 +229,18 @@ Místico que canaliza a magia pela fé, pela devoção e pela sintonia com o mun
 
 **Equipamento Inicial:**
 
-- Uma arma de uma mão à escolha (adaga, sabre ou cajado) e um **amuleto** (anel, brinco, adorno no cajado ou na roupa) — seu foco mágico. Sem ele, não pode conjurar.
+- Uma arma de uma mão à escolha (adaga, sabre ou cajado) e um **amuleto** (anel, brinco, adorno no cajado ou na roupa) — seu **símbolo de fé** e foco mágico. Sem ele, não pode conjurar.
 - Roupas simples de linho e um pequeno saco de oferendas.
 - Incensos e oferendas (cobrem o registro de 3 magias iniciais), cantil, kit de suprimentos (2 dias), 5 peças de prata.
 
 **Talentos Iniciais:**
 
-- **Devoção:** sua **Moral Base** soma **`+2`** diretamente à fórmula (`((COR + MEN + INS) ÷ 3) + 2`, arredondado para baixo, teto `8`). Assim, você inicia no Nível 1 com Moral Base **3**, e sua conexão espiritual cresce em harmonia com o equilíbrio dos seus três atributos. Além do descanso completo (que move sua Moral 1 ponto em direção à Base), você pode recuperar ou elevar Moral por atos de devoção (Capítulo 8).
-- **Conexão:** conjura usando `d20 + Moral` (+ bônus de Primor, se houver) contra a CD da magia. Falha normal: perde 1 ponto de Moral. Desastre (`1` natural ou margem ≥ 8): perde **2 pontos de Moral no total** (`1` pela falha + `1` adicional pelo Desastre mágico) e o Mestre rola `1d20` de gravidade para a complicação mágica. Triunfo (`20` natural): sucesso automático, `+1` Moral e benefício negociado com teste de Moral (Capítulos 1 e 7). Moral 0 = não pode conjurar normalmente.
+- **Devoção:** sua **Moral Base** soma **`+2`** diretamente à fórmula (`((COR + MEN + INS) ÷ 3) + 2`, arredondado para baixo, teto `8`). Assim, você inicia no Nível 1 com Moral Base **3**, e sua conexão com a fé cresce em harmonia com o equilíbrio dos seus três atributos. Além do descanso completo (que move sua Moral 1 ponto em direção à Base), você pode recuperar ou elevar Moral por atos de devoção (Capítulo 8).
+- **Conexão:** conjura usando `d20 + Moral` (+ bônus de Primor, se houver, **máximo `+1` por Forma**) contra a CD da magia. Falha normal: perde 1 ponto de Moral. Desastre (`1` natural ou margem ≥ 8): perde **2 pontos de Moral no total** (`1` pela falha + `1` adicional pelo Desastre mágico) e o Mestre rola `1d20` de gravidade para a complicação mágica. Triunfo (`20` natural): sucesso automático, `+1` Moral e benefício negociado com teste de Moral (Capítulos 1 e 7). Moral 0 = não pode conjurar normalmente.
 - **Amuleto:** começa com **3 magias registradas** em seu amuleto (das Formas em que tem fluência). Ao conjurar uma magia registrada, rola com **Vantagem**.
-- **Ouvir o Mundo:** pode fazer um teste de Instinto para sentir a direção da natureza, equilíbrio ou corrupção ao redor, recebendo intuições ou presságios a critério do Mestre.
+- **Ouvir o Chamado:** pode fazer um teste de Instinto para sentir a direção e a proximidade daquilo a que serve — um lugar sagrado, um fiel em perigo, uma corrupção contrária à sua fé — recebendo intuições ou presságios a critério do Mestre.
 
-#### Progressão do Druida (`1d20`)
+#### Progressão do Arauto (`1d20`)
 
 | **d20** | **Talento** | **Descrição** |
 | --- | --- | --- |
@@ -236,11 +248,13 @@ Místico que canaliza a magia pela fé, pela devoção e pela sintonia com o mun
 | 4–6 | Nova Magia | Adiciona 1 magia de uma Forma em que você já tem fluência ao seu amuleto, sem custo ou teste. |
 | 7–9 | Treino Intensivo | Realize 1 teste extra de evolução de atributo usando o dado da classe. |
 | 10–12 | Especialização em Ataque | +1 de ataque com uma arma à sua escolha (cumulativo até +3 na mesma arma). |
-| 13–16 | Primor | Escolha: adquirir **fluência** em uma nova Forma ou receber `+1` permanente em conjuração de uma Forma em que já é fluente (máximo +3 por Forma). |
+| 13–16 | Primor | Escolha: adquirir **fluência** em uma nova Forma ou receber `+1` permanente em conjuração de uma Forma em que já é fluente. **O Arauto soma no máximo `+1` por Forma** (o Arcanista vai até `+3`). |
 | 17 | Bênção | Aumenta permanentemente sua Moral Base em `+1` (até o teto 8) e recupera `+1` ponto de Moral imediato. |
 | 18–20 | Talento de Classe | Escolha um talento exclusivo da lista abaixo. |
 
-**Talentos de Classe do Druida:**
+**Leitura da tabela:** ela gasta **35%** em magia (*Nova Magia* + *Primor*), **30%** em combate (*Vigor* + *Especialização em Ataque*) e o resto em crescimento geral (*Treino Intensivo*, *Bênção* e *Talento de Classe*). Nenhum dos dois lados domina — é a definição do híbrido.
+
+**Talentos de Classe do Arauto:**
 
 - **Resiliência Espiritual:** se errar uma magia por até 2 pontos, não perde o ponto de Moral.
 - **Devoção Duradoura:** uma vez por descanso completo, você pode conjurar uma magia registrada tratando sua Moral como `+1` ponto maior para aquele teste (inclusive acima do teto 8).

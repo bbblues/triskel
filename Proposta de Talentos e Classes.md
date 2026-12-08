@@ -76,7 +76,7 @@ O cap. 9 §3 fixa a escada por atributo, mas **nunca declarou a cota por classe*
 | --- | --- | :---: | :---: |
 | Ladino | 5 + 8 + 7 | **20** | 19,94 |
 | Especialista | 6 + 6 + 8 | **20** | 19,77 |
-| Druida | 6 + 6 + 6 | 18 | 18,30 |
+| Arauto | 6 + 6 + 6 | 18 | 18,30 |
 | Combatente | 8 + 6 + 4 | 18 | 17,83 |
 | Arcanista | 4 + 6 + 8 | 18 | 17,83 |
 
@@ -88,11 +88,11 @@ O cap. 9 §3 fixa a escada por atributo, mas **nunca declarou a cota por classe*
 | **Ladino** | 5 / 8 / **7** | 5 / 8 / **6** | MEN `mid-hig` → `mid` | −1,0 MEN (deixa de empatar com o Especialista) |
 | **Especialista** | **6** / 6 / 8 | **5** / 6 / 8 | COR `mid` → `mid-low` | −2,6 Vitalidade |
 | **Arcanista** | **4** / 6 / 8 | **5** / 6 / 8 | COR `low` → `mid-low` | **+3,2 Vitalidade** — alivia D4 |
-| **Druida** | **6** / 6 / 6 | **7** / 6 / 6 | COR `mid` → `mid-hig` | +1,0 COR |
+| **Arauto** | **6** / 6 / 6 | **7** / 6 / 6 | COR `mid` → `mid-hig` | +1,0 COR |
 
 *Somas esperadas no Nv 10 após a normalização: 18,9 · 18,9 · 18,9 · 18,9 · 19,3 — dentro do arredondamento do alvo 19. Note o efeito colateral do Combatente: subir a MEN de `low` para `mid-low` leva a **Moral Base** de 5 para 6 — o tanque deixa de ser o pior em Moral junto com o Arcanista.*
 
-> **Alternativa sem nerf:** levar todas a **20** em vez de 19. É mais fácil de vender na mesa (nenhuma classe perde nada), mas exige **duas** trocas no Combatente, no Arcanista e no Druida, e sobe o poder geral em ~1 grade. **Recomendo a cota 19**, porque as duas classes que perdem são exatamente as duas que estão na frente, e a troca é de uma grade só.
+> **Alternativa sem nerf:** levar todas a **20** em vez de 19. É mais fácil de vender na mesa (nenhuma classe perde nada), mas exige **duas** trocas no Combatente, no Arcanista e no Arauto, e sobe o poder geral em ~1 grade. **Recomendo a cota 19**, porque as duas classes que perdem são exatamente as duas que estão na frente, e a troca é de uma grade só.
 
 ---
 
@@ -129,7 +129,7 @@ A perfuração deixa de ser estritamente pior e passa a ser uma **troca honesta*
 
 | Entrada | Hoje | Proposta |
 | --- | --- | --- |
-| **Vigor** | `+3` (Ladino/Esp./Arc.) ou `+4` (Comb./Druida) | **`+4` para todos**, e **uma única entrada** por tabela |
+| **Vigor** | `+3` (Ladino/Esp./Arc.) ou `+4` (Comb./Arauto) | **`+4` para todos**, e **uma única entrada** por tabela |
 | **Segundo Fôlego** | `1d6` PV, ação, `1×`/descanso | **`1d6 + Nível`** PV (`13,5` no Nv 10) — passa a valer a ação |
 | **Bênção** | `+1` Moral Base (teto 8) — morta, porque a fórmula já bate no 8 | **`+1` Moral Base *e* o teto de Moral sobe para `9`** (máx. 10) |
 | **Nova Proficiência** (Arcanista) | Armas Leves — arma **pior** que a adaga | **Ferramenta técnica ou Forma**, nunca arma |
@@ -283,7 +283,7 @@ O defeito central dele é **não ter identidade de combate** (§5 da análise). 
 
 ---
 
-### 5.5 Druida
+### 5.5 Arauto
 
 **Chassi (Nv 1)**
 - Armas Simples e Leves/Precisão; 2 Formas; **Amuleto** (3 magias, Vantagem nelas).
@@ -304,7 +304,7 @@ O defeito central dele é **não ter identidade de combate** (§5 da análise). 
 | **Casca de Carvalho** | 1,5 C | Se não se mover no turno, `+2` RD até o próximo turno. |
 | **Comunhão** | 2 S | `1×`/descanso, 1h: recupera **2 Moral** e remove 1 Fadiga de todos os presentes. |
 
-**Tabela (`1d20`)**: Vigor (1–3), Nova Magia (4–6), Treino Intensivo (7–9), Esp. Ataque (10–12), Primor (13–16), **Bênção** (17: `+1` Moral Base **e teto sobe a 9**), Mente Fortificada (18), **Erudição** (19–20).
+**Tabela (`1d20`)**: Vigor (1–3), Nova Magia (4–6), Treino Intensivo (7–9), Esp. Ataque (10–12), Primor (13–16; **máx. `+1` por Forma**), **Bênção** (17: `+1` Moral Base **e teto sobe a 9**), Mente Fortificada (18), **Erudição** (19–20).
 
 ---
 
@@ -344,7 +344,7 @@ Resta uma distância de `~2,3×` que **deve ser aceita**. Um conjurador com meta
 
 1. **A tabela sorteia ou escolhe?** (a) mantém `1d20`; (b) `2d20`, escolhe um *(recomendo)*; (c) escolha livre de uma lista de 3.
 2. **Cota 19** (uma grade a menos nas duas classes da frente) ou **20** (uma grade a mais nas três de trás)? *Recomendo 19.*
-3. **A cura de classe do Druida entra?** *Ritual de Cura* resolve a decisão aberta do cap. 0 §7.1 (#3) por 1,5 PT — barato.
+3. **A cura de classe do Arauto entra?** *Ritual de Cura* resolve a decisão aberta do cap. 0 §7.1 (#3) por 1,5 PT — barato.
 4. **Vitalidade `+Nível`?** *Recomendo não* (§4.5, opção A): a erosão é coerente com o pilar, só precisa ser declarada.
 5. ***Domínio* continua sendo Vantagem num atributo inteiro?** A proposta o reduz a três situações nomeadas. Se a resposta for "não", o talento precisa de preço de pilar explícito (≈10 PT) e vira a escolha mais forte do jogo.
 

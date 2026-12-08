@@ -83,7 +83,7 @@ A **Esquiva** representa a dificuldade de ser atingido em combate e é calculada
 | --- | --- |
 | **Combatente** | **9** |
 | **Ladino** | **9** |
-| **Druida** | **8** |
+| **Arauto** | **8** |
 | **Especialista** | **8** |
 | **Arcanista** | **8** |
 

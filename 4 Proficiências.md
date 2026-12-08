@@ -77,11 +77,11 @@ Existem sete **Formas**, cada uma um domínio da magia:
 | **Ilusória** | Sentidos, invisibilidade, imagens, sons |
 | **Profana** | Trevas, maldições, pactos, necromancia |
 
-- **Só Arcanistas e Druidas conjuram.** Combatente, Ladino e Especialista não têm tradição mágica.
+- **Só Arcanistas e Arautos conjuram.** Combatente, Ladino e Especialista não têm tradição mágica.
 - **Fluência:** o conjurador começa **fluente em 2 Formas**. Conjurar uma magia de uma Forma em que é fluente não impõe penalidade; conjurar fora dela impõe **Desvantagem** e não soma Primor.
-- **Registro ≠ fluência:** uma magia registrada no grimório (Arcanista) ou amuleto (Druida) rola com **Vantagem**, seja ou não de uma Forma em que o conjurador é fluente. Se não for fluente, a Vantagem do registro e a Desvantagem da Forma **se anulam** — rola normal.
+- **Registro ≠ fluência:** uma magia registrada no grimório (Arcanista) ou amuleto (Arauto) rola com **Vantagem**, seja ou não de uma Forma em que o conjurador é fluente. Se não for fluente, a Vantagem do registro e a Desvantagem da Forma **se anulam** — rola normal.
 - **Origem não dá Formas.** Um Shide ou Fomoriano conjurador usa as Formas da classe; a magia rúnica do Shide fica arquivada para um suplemento.
-- **Evolução:** ao subir de nível, o conjurador pode ganhar **fluência** em uma nova Forma ou `+1` cumulativo de **Primor** em uma Forma em que já é fluente (máximo `+3`), conforme a tabela da classe.
+- **Evolução:** ao subir de nível, o conjurador pode ganhar **fluência** em uma nova Forma ou `+1` cumulativo de **Primor** em uma Forma em que já é fluente (máximo `+3`; **o Arauto para em `+1`**, ver 3.5), conforme a tabela da classe.
 
 ---
 

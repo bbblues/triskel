@@ -6,38 +6,38 @@ A magia em Triskel não é uma força unificada. Ela se manifesta por caminhos d
 
 ### 7.1 O que é a Magia
 
-A **magia** — chamada de **a Arte** por quem a estuda — é a energia que permeia todas as coisas. Está presente em cada pedra, árvore e criatura, integrada à própria natureza. Não é uma divindade personificada, mas uma força viva e **indiferente**: não planeja nem julga, mas **responde**. Responde à devoção dos druidas, à disciplina dos arcanistas e à corrupção quando o equilíbrio se rompe.
+A **magia** — chamada de **a Arte** por quem a estuda — é a energia que permeia todas as coisas. Está presente em cada pedra, árvore e criatura, integrada à própria natureza. Não é uma divindade personificada, mas uma força viva e **indiferente**: não planeja nem julga, mas **responde**. Responde à devoção dos arautos, à disciplina dos arcanistas e à corrupção quando o equilíbrio se rompe.
 
 #### Quem Pode Usar Magia
 
 - **Arcanistas:** manipulam a magia pelo estudo e disciplina, **forçando-a a obedecer** por meio de grimórios e componentes. Quando erram, o desgaste atinge sua mente.
-- **Druidas:** conectam-se à magia pela fé e devoção. Sua magia é orgânica, ritualística e ligada ao equilíbrio natural; falhar abala sua convicção espiritual (Moral).
+- **Arautos:** conectam-se à magia pela fé e pela devoção — a um deus, a uma causa, a um juramento ou à própria ordem do mundo. Sua magia é ritualística e vem do chamado; falhar abala sua convicção espiritual (Moral).
 - **Combatente, Ladino e Especialista:** não possuem tradição mágica e não podem conjurar.
 
 ---
 
-### 7.2 Conjuração — Regras Gerais (Arcanistas e Druidas)
+### 7.2 Conjuração — Regras Gerais (Arcanistas e Arautos)
 
 Toda tentativa de conjurar uma magia segue quatro passos:
 
 1. **O jogador descreve o efeito desejado** dentro dos limites de sua tradição.
 2. **O Mestre define a CD** (entre 8 e 21, conforme a Seção 7.6). O jogador pode **aceitar ou desistir**; se desistir, nada acontece e não há custo.
-3. **O jogador realiza o teste de conjuração:** `d20 + Atributo` (+ bônus de *Primor* na Forma, se houver) contra a CD definida.
+3. **O jogador realiza o teste de conjuração:** `d20 + Atributo` (+ bônus de *Primor* na Forma, se houver; **o Arauto soma no máximo `+1` por Forma**, ver 3.5) contra a CD definida.
    - **Arcanista:** usa **Mente**.
-   - **Druida:** usa **Moral**.
+   - **Arauto:** usa **Moral**.
    - **Magia registrada** (no grimório ou amuleto): rola com **Vantagem**.
    - **Sem fluência na Forma:** sofre **Desvantagem** e não soma bônus de Primor.
 4. **Resolve-se o resultado:**
 
 - **Sucesso:** resultado igual ou superior à CD. A magia se manifesta sem perda de atributo.
 - **Falha normal:** resultado abaixo da CD (margem de falha ≤ 7 e sem `1` natural). A magia dissipa e o conjurador perde **1 ponto do atributo usado** (Mente ou Moral).
-- **Desastre (`1` natural ou margem de falha ≥ 8):** a magia falha e o conjurador sofre o custo de falha **mais** a penalidade de **`–1 ponto de Moral`** pelo Desastre — assim, **Arcanistas** perdem `1 Mente + 1 Moral`, e **Druidas** perdem **`2` pontos de Moral no total** (`1` pela falha + `1` adicional pelo Desastre mágico). Além disso, o Mestre rola **`1d20` de gravidade** (Capítulo 1) para determinar a complicação mágica imediata (explosão arcana, condição adversa, dano ao foco, atração de criaturas, etc.).
+- **Desastre (`1` natural ou margem de falha ≥ 8):** a magia falha e o conjurador sofre o custo de falha **mais** a penalidade de **`–1 ponto de Moral`** pelo Desastre — assim, **Arcanistas** perdem `1 Mente + 1 Moral`, e **Arautos** perdem **`2` pontos de Moral no total** (`1` pela falha + `1` adicional pelo Desastre mágico). Além disso, o Mestre rola **`1d20` de gravidade** (Capítulo 1) para determinar a complicação mágica imediata (explosão arcana, condição adversa, dano ao foco, atração de criaturas, etc.).
 - **Triunfo (`20` natural):** sucesso automático e espetacular. O conjurador ganha imediatamente **`+1 ponto de Moral`** (até o teto `8`) e pode propor um benefício adicional (dano maximizado, duração dobrada, alvo extra, etc.), resolvido com um **teste de Moral** contra a CD definida pelo Mestre (conforme a Seção 1.7).
 
 #### Atributo em 0 e Conjuração Desesperada
 
 - **Mente 0 (Arcanista):** fica **Inconsciente** até recuperar ao menos 1 ponto de Mente.
-- **Moral 0 (Druida):** não pode conjurar normalmente e sofre **Desvantagem** em todos os testes de Moral até recuperar ao menos 1 ponto.
+- **Moral 0 (Arauto):** não pode conjurar normalmente e sofre **Desvantagem** em todos os testes de Moral até recuperar ao menos 1 ponto.
 - **Conjuração desesperada:** com o atributo em 0 (caso consciente), o conjurador pode tentar uma última magia rolando com **Desvantagem**. Se falhar, sofre **`1d6` de dano** (ignora RD) e desmaia imediatamente. Se passar, o efeito ocorre e ele desmaia logo em seguida.
 
 #### Conjuração sob Estresse
@@ -47,7 +47,7 @@ Em combate ou perigo iminente, sofrer dano, cair ou sofrer interrupção brusca 
 #### Recuperação de Atributos Mágicos
 
 - **Arcanista (Mente):** 4 horas de sono recupera 1 ponto; 8 horas de sono completo recupera todos os pontos perdidos (se sem Sede).
-- **Druida (Moral):** segue a regra geral da Moral — cada descanso completo (8 horas) move sua Moral **1 ponto em direção à sua Moral Base** (que recebe `+2` pela Devoção, teto `8`); atos significativos de devoção e equilíbrio natural podem recuperar ou elevar pontos adicionais, a critério do Mestre.
+- **Arauto (Moral):** segue a regra geral da Moral — cada descanso completo (8 horas) move sua Moral **1 ponto em direção à sua Moral Base** (que recebe `+2` pela Devoção, teto `8`); atos significativos de devoção e fidelidade à sua fé podem recuperar ou elevar pontos adicionais, a critério do Mestre.
 
 ---
 
@@ -56,8 +56,8 @@ Em combate ou perigo iminente, sofrer dano, cair ou sofrer interrupção brusca 
 As sete **Formas** definem os domínios de efeitos mágicos (detalhadas no Capítulo 4):
 **Elemental**, **Vital**, **Carne**, **Mística**, **Mental**, **Ilusória** e **Profana**.
 
-- **Arcanistas e Druidas** começam **fluentes** em **2 Formas**. Podem improvisar efeitos fora delas com **Desvantagem**.
-- Ao subir de nível, conjuradores podem adquirir **fluência** em novas Formas ou somar **`+1` cumulativo** (máximo `+3` por Forma) em uma Forma em que já são fluentes através de *Primor*.
+- **Arcanistas e Arautos** começam **fluentes** em **2 Formas**. Podem improvisar efeitos fora delas com **Desvantagem**.
+- Ao subir de nível, conjuradores podem adquirir **fluência** em novas Formas ou somar **`+1` cumulativo** (máximo `+3` por Forma; **o Arauto para em `+1`**) em uma Forma em que já são fluentes através de *Primor*.
 
 ---
 
@@ -69,7 +69,7 @@ As regras de **magia rúnica** do Shide não fazem parte do núcleo. Elas ficam 
 
 ### 7.5 Rituais
 
-Um ritual é uma versão demorada e meticulosa de uma magia, realizada fora de combate em local seguro (disponível para **Arcanistas** e **Druidas**).
+Um ritual é uma versão demorada e meticulosa de uma magia, realizada fora de combate em local seguro (disponível para **Arcanistas** e **Arautos**).
 
 | **CD da Magia** | **Tempo de Ritual** |
 | --- | --- |
@@ -83,7 +83,7 @@ Um ritual é uma versão demorada e meticulosa de uma magia, realizada fora de c
 - **Falha em ritual:** indica que o conjurador não consegue realizar aquele efeito naquelas condições; precisa alterar o contexto (local, momento ou preparo) para tentar novamente. Um Desastre em ritual aplica normalmente as perdas de atributo/Moral e a rolagem de `1d20` de gravidade do Mestre.
 - **Benefícios:**
   - **Arcanista:** pode conjurar uma magia de uma Forma em que **não tem fluência** sem sofrer Desvantagem.
-  - **Druida:** recebe **Vantagem** no teste de conjuração (mesmo para magias não registradas no amuleto).
+  - **Arauto:** recebe **Vantagem** no teste de conjuração (mesmo para magias não registradas no amuleto).
 
 ---
 
@@ -202,7 +202,7 @@ Relíquias de uma era perdida, encontradas em **ruínas antigas**, no **mercado 
 | **Adaga Rúnica** | Incomum | `+1` de dano e ignora 1 ponto de RD. |
 | **Capa da Neblina** | Incomum | 1 vez por dia, ação para ficar **Invisível** por 1 rodada. |
 | **Elmo Antigo** | Raro | Visão na penumbra como luz plena e `+1` em salvaguardas de Instinto contra surpresa. |
-| **Cajado de Carvalho** | Raro | Foco druídico; 1 vez por meio descanso, gasta 1 Moral para curar `1d6` Vitalidade. |
+| **Cajado de Carvalho** | Raro | Foco do Arauto; 1 vez por meio descanso, gasta 1 Moral para curar `1d6` Vitalidade. |
 | **Anel de Fogo** | Raro | Lança *Labareda* (CD 10) sem risco de perda de atributo, 1 vez por dia. |
 | **Fragmento Arcano** | Muito Raro | Foco arcano; concede `+2` em conjuração de uma Forma específica e vibra quando há magia próxima. |
 

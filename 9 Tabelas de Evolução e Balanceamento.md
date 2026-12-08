@@ -77,7 +77,7 @@ Valor esperado no Nv 10, partindo do valor inicial indicado (1 ou 3), e chance d
 | **Ladino** | `mid-low` 1d6 | `hig` 1d12 Vant. | `mid-hig` 1d8 Vant. |
 | **Especialista** | `mid` 1d8 | `mid` 1d8 | `hig` 1d12 Vant. |
 | **Arcanista** | `low` 1d6 Desv. | `mid` 1d8 | `hig` 1d12 Vant. |
-| **Druida** | `mid` 1d8 | `mid` 1d8 | `mid` 1d8 |
+| **Arauto** | `mid` 1d8 | `mid` 1d8 | `mid` 1d8 |
 
 **Valor esperado em Nv 1 / 3 / 7 / 10:**
 
@@ -95,11 +95,13 @@ Valor esperado no Nv 10, partindo do valor inicial indicado (1 ou 3), e chance d
 | **Arcanista** | COR `low` | 1,00 | 2,22 | 3,45 | **3,96** |
 | | INS `mid` | 1,00 | 2,64 | 4,86 | 5,90 |
 | | MEN `hig` | 3,00 | 4,83 | 7,60 | **7,97** |
-| **Druida** | COR `mid` (+1) | 3,00 | 4,17 | 5,76 | **6,50** |
+| **Arauto** | COR `mid` (+1) | 3,00 | 4,17 | 5,76 | **6,50** |
 | | INS `mid` | 1,00 | 2,64 | 4,86 | 5,90 |
 | | MEN `mid` | 1,00 | 2,64 | 4,86 | 5,90 |
 
-*O `+1` de criação vale ~0,6 no Nv 10 — meia grade. Por isso o COR do Druida (que recebe o `+1`) termina em 6,50, acima dos outros `mid` (5,90). Se o `+1` for para INS, troque os dois.*
+*O `+1` de criação vale ~0,6 no Nv 10 — meia grade. Por isso o COR do Arauto (que recebe o `+1`) termina em 6,50, acima dos outros `mid` (5,90). Se o `+1` for para INS, troque os dois.*
+
+**Teto de conjuração no Nv 10.** A Moral do Arauto e a Mente do Arcanista chegam perto do teto 8 (o Arauto para em **8,00** pela fórmula com `+2`; o Arcanista em **7,97**). O que separa os dois é o *Primor*: o Arcanista soma até `+3` por Forma, o Arauto até `+1`. Teto efetivo: **`7,97 + 3 = 10,97`** contra **`8,00 + 1 = 9,00`**. É essa diferença — somada à recuperação (Mente volta inteira em 8 h; Moral volta 1 por descanso) — que mantém o Arauto **abaixo do Arcanista na magia**, como o seu combate fica abaixo do Combatente.
 
 ---
 
@@ -111,7 +113,7 @@ Premissas: base por classe, escudo leve (+1) para todos, escudo pesado (+2) para
 |---|---|---|---|---|---|---|
 | **Combatente** | 7,97 | **34** | 16,9 | 6 | **5,4** | **6,3** |
 | **Ladino** | 5,03 | 25 | 17,97 | 1 | 7,7 | 3,2 |
-| **Druida** | 6,50 | 30 | 14,9 | 3 | 8,4 | 3,6 |
+| **Arauto** | 6,50 | 30 | 14,9 | 3 | 8,4 | 3,6 |
 | **Especialista** | 5,90 | 28 | 14,9 | 3 | 8,4 | 3,3 |
 | **Arcanista** | 3,96 | 22 | 14,9 | 2 | 9,1 | **2,4** |
 
@@ -141,16 +143,17 @@ Premissas: base por classe, escudo leve (+1) para todos, escudo pesado (+2) para
 - Contusão: `min(max(0, COR − 2), teto da arma)` — desarmado/cajado 1, tacape/mangual 2, maça/martelo 3, **malho 5**.
 - **RD total máximo 8** (armadura + Armadura Familiar + Origem).
 - **`mid-low` = 1d6** (alvo 5,03) e **`hig` = 1d12 Vant.** (alvo 7,97).
-- Ladino com a mesma resistência do Especialista/Druida (~3,2–3,8 golpes) — **intencional**.
+- Ladino com a mesma resistência do Especialista/Arauto (~3,2–3,8 golpes) — **intencional**.
 - Dano mínimo de 1 por golpe.
 - Acerto exige **igualar ou superar** a Esquiva.
 - **Armas:** todas abertas a todas as classes; ataque = `d20 + atributo regente` escolhido pelo jogador. Não há proficiência, categoria ou restrição de arma.
 - **Treino:** sem treino = normal; treinado = **Vantagem**. Só a magia pune a falta de fluência na Forma (**Desvantagem**).
 - **Antecedentes:** Origem escolhida; Ocupação sorteada em `1d12`; bônus de Ocupação em aberto.
+- **Arauto** (antigo **Druida**): classe híbrida de fé; `+1` COR ou INS, `1d8`/`1d8`/`1d8`, Esquiva 8, Moral Base `+2`. **Primor limitado a `+1` por Forma** e tabela com 35% de magia contra 45% do Arcanista — é o que garante o contrato: **abaixo do Combatente no combate, abaixo do Arcanista na magia**.
 
 **Aberto (precisa de decisão):**
 - Conjuradores 2x mais frágeis que o Combatente: **agendado — será corrigido com talentos**, não com regra de Esquiva.
-- O Druida com COR 6,50: continua sendo o conjurador "de corpo treinado" ou deveria descer para `mid-low`?
+- O Arauto com COR 6,50: o `+1` em COR é o que sustenta o lado marcial do híbrido (Vitalidade 30, acima do Arcanista e abaixo do Combatente). Mantém ou desce para `mid-low`?
 - **Especialização por tipo de arma** (Corte/Perfuração/Contusão) substituiu a especialização por categoria: recalcular o dano esperado quando as entradas de classe forem fechadas.
 - **Bônus de Ocupação** ainda não existem: a tabela do cap. 2 é provisória e não entra nesta conta.
 

@@ -14,16 +14,16 @@ Este capítulo trata do fluxo da campanha: exploração, oscilações da Moral, 
 
 ### 8.2 Moral
 
-A **Moral (MOR)** varia de **0 a 8** e é usada em salvaguardas contra medo e desespero (`d20 + Moral`), testes de sorte, Intervenção Narrativa e conjuração druídica. Com **Moral 0**, todos os testes de Moral sofrem **Desvantagem** e Druidas não podem conjurar normalmente.
+A **Moral (MOR)** varia de **0 a 8** e é usada em salvaguardas contra medo e desespero (`d20 + Moral`), testes de sorte, Intervenção Narrativa e conjuração do Arauto. Com **Moral 0**, todos os testes de Moral sofrem **Desvantagem** e Arautos não podem conjurar normalmente.
 
-**Moral Base:** é o equilíbrio natural do personagem, calculado pelos valores **permanentes** dos seus atributos: **`(COR + MEN + INS) ÷ 3`** (arredondado para baixo, **mínimo 2**, **teto 8**). **Druidas** somam `+2` diretamente à fórmula (`((COR + MEN + INS) ÷ 3) + 2`, teto `8`). Personagens começam no Nível 1 com a Moral atual igual à sua Moral Base.
+**Moral Base:** é o equilíbrio natural do personagem, calculado pelos valores **permanentes** dos seus atributos: **`(COR + MEN + INS) ÷ 3`** (arredondado para baixo, **mínimo 2**, **teto 8**). **Arautos** somam `+2` diretamente à fórmula (`((COR + MEN + INS) ÷ 3) + 2`, teto `8`). Personagens começam no Nível 1 com a Moral atual igual à sua Moral Base.
 
 **Retorno à Base no Descanso Completo:** a cada descanso completo (8 horas), a Moral atual caminha **1 ponto na direção da Moral Base**. Se estiver abaixo da Base (por traumas, gastos ou falhas), recupera `+1`; se estiver acima da Base (por euforia ou inspiração heroica), reduz `–1` até retornar ao equilíbrio.
 
 Ao final de cada sessão ou evento marcante, o Mestre aplica ajustes narrativos (sempre dentro da faixa `0–8`, podendo ultrapassar a Moral Base):
 
 - **Ganhos (+1 Moral):** obter um **Triunfo (20 natural)** em qualquer teste (imediato); concluir um marco importante; agir conforme convicções apesar de alto custo pessoal; realizar atos de bravura ou compaixão inspiradores; participar de ritual ou bênção significativa.
-- **Perdas (–1 Moral):** obter um **Desastre (1 natural)** em qualquer teste (imediato; em Desastre mágico, Druidas perdem `2` pontos de Moral no total); falhar em tarefa ligada à própria convicção; violar preceitos ou agir contra a própria índole; sofrer trauma severo (morte de aliado, tortura, derrota humilhante); falhar em salvaguarda contra medo/desespero mágico.
+- **Perdas (–1 Moral):** obter um **Desastre (1 natural)** em qualquer teste (imediato; em Desastre mágico, Arautos perdem `2` pontos de Moral no total); falhar em tarefa ligada à própria convicção; violar preceitos ou agir contra a própria índole; sofrer trauma severo (morte de aliado, tortura, derrota humilhante); falhar em salvaguarda contra medo/desespero mágico.
 
 ---
 
@@ -63,7 +63,7 @@ Cada criatura tem uma **Receptividade** (3 a 18), definida pela narrativa ou rol
 - **Abordagem pacífica:** o grupo descreve o que diz ou faz; o Mestre ajusta a CD pela qualidade do argumento ou oferta (Capítulo 1) e pede um teste de **Mente** (ou **Corpo/Moral** para intimidação) contra a Receptividade. Sucesso: a criatura fica neutra ou amigável; falha: reage mal.
 - **Tornar amigável:** oferecer agrado ou argumento e testar `d20 + Mente` (+ modificadores) contra a Receptividade; sucesso = amigável; falha = neutra.
 - **Reverter hostil:** testar com **Desvantagem** contra a Receptividade; falha = ataca imediatamente.
-- **Voz da Terra (Druida):** Vantagem com animais e criaturas naturais.
+- **Voz da Terra (Arauto):** Vantagem com animais e criaturas naturais.
 
 #### Monstros, Conversão e Referência de Ameaças
 

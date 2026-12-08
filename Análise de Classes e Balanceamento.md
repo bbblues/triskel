@@ -54,7 +54,7 @@ O capítulo 3 chama de "Talentos Iniciais" coisas de naturezas diferentes. Conta
 | Ladino | 4 | 0 | **4** |
 | Especialista | 5 | 0 | **5** |
 | Arcanista | 4 | 2 (*Conjuração*, *Recuperação Rápida*) | **2** |
-| Druida | 4 | 2 (*Devoção*, *Conexão*) | **2** |
+| Arauto | 4 | 2 (*Devoção*, *Conexão*) | **2** |
 
 **O Combatente começa o jogo com três vezes mais features que o Arcanista**, e essa distância não fecha nunca: cada nível dá a mesma quantidade de coisa para todo mundo (3 testes de evolução + 1 rolagem de tabela). A desvantagem do Nv 1 é **permanente**.
 
@@ -78,12 +78,12 @@ O Pilar 5 promete "crescimento horizontal". Contando, entrada por entrada, **qua
 | **Combatente** | Vigor, Esp. Dano, Esp. Ataque, Treino, Golpe Poderoso | **75%** | **só** *Talento de Classe* (15%) |
 | **Ladino** | Vigor ×2, Esp. Dano, Esp. Ataque, Treino | **70%** | *Nova Prof.*, *Mobilidade*, *Talento* (30%) |
 | **Especialista** | Vigor, Esp. Dano, Esp. Ataque, Treino | **65%** | *Nova Prof.*, *Mente Prep.*, *Talento* (35%) |
-| **Druida** | Vigor, Treino, Esp. Ataque, Bênção + metade de *Primor* | **60%** | *Nova Magia*, *Primor* (Forma), *Talento* |
+| **Arauto** | Vigor, Treino, Esp. Ataque, Bênção + metade de *Primor* | **60%** | *Nova Magia*, *Primor* (Forma), *Talento* |
 | **Arcanista** | Vigor, Treino + metade de *Primor* | **37%** | *Nova Magia*, *Nova Prof.*, *Mente Fort.*, *Talento* |
 
 A leitura correta não é "marcial é chato, conjurador é legal" — é mais estreita e mais grave: **o Combatente é a única classe cuja tabela tem uma só entrada que abre opção.** Em dez níveis isso significa, na média, `6,75` rolagens numéricas contra `1,35` escolha de talento.
 
-O Arcanista tem duas portas (*Nova Magia*, e *Primor* para uma Forma nova); o Druida, idem. O Combatente tem uma — e ela é sorteada.
+O Arcanista tem duas portas (*Nova Magia*, e *Primor* para uma Forma nova); o Arauto, idem. O Combatente tem uma — e ela é sorteada.
 
 **Números:** o ganho acumulado esperado da tabela do Combatente em 9 níveis é `+1,35 ataque`, `+1,35 dano`, `+1,35 golpe poderoso`, `+5,4 Vitalidade` e **uma** escolha de talento de classe. Isso é *um* ponto de atributo e meio, espalhado por dez níveis.
 
@@ -93,11 +93,11 @@ O Arcanista tem duas portas (*Nova Magia*, e *Primor* para uma Forma nova); o Dr
 
 ### D3 — O talento de classe é um bilhete de loteria
 
-A entrada "Talento de Classe" ocupa 10% (Ladino, Especialista, Arcanista) ou 15% (Combatente, Druida) da tabela. Em 9 subidas de nível:
+A entrada "Talento de Classe" ocupa 10% (Ladino, Especialista, Arcanista) ou 15% (Combatente, Arauto) da tabela. Em 9 subidas de nível:
 
 | Classe | p por nível | Esperado na campanha | P(ter ao menos 1) |
 | --- | :---: | :---: | :---: |
-| Combatente, Druida | 15% | **1,35** | **77%** |
+| Combatente, Arauto | 15% | **1,35** | **77%** |
 | Ladino, Especialista, Arcanista | 10% | **0,90** | **61%** |
 
 **39% dos Arcanistas chegam ao Nv 10 sem nunca escolher um talento de classe.** E o poço é de 3 ou 4 opções, então a "identidade de classe" no topo é, na média, **uma escolha feita uma vez, no meio da campanha, sorteada**.
@@ -118,7 +118,7 @@ O cap. 9 §7 registra como decisão aberta: *"Conjuradores 2x mais frágeis que 
 | --- | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Combatente** | 34 | 16,9 | 6 | 5,4 | **6,3** | 1,00× |
 | **Ladino** | 25 | 18,0 | 3 | 6,6 | **3,8** | 1,7× |
-| **Druida** | 30 | 14,9 | 3 | 8,4 | **3,6** | 1,8× |
+| **Arauto** | 30 | 14,9 | 3 | 8,4 | **3,6** | 1,8× |
 | **Especialista** | 28 | 14,9 | 3 | 8,4 | **3,3** | 1,9× |
 | **Arcanista** | 22 | 14,9 | 2 | 9,1 | **2,4** | **2,6×** |
 
@@ -148,7 +148,7 @@ O cap. 9 §3 apresenta uma **escada uniforme** de grades com alvos 4/5/6/7/8. Ma
 | --- | --- | :---: | :---: |
 | **Ladino** | mid-low 5 + hig 8 + mid-hig 7 | **20** | **19,94** |
 | **Especialista** | mid 6 + mid 6 + hig 8 | **20** | **19,77** |
-| **Druida** | mid 6 + mid 6 + mid 6 | **18** | **18,30** |
+| **Arauto** | mid 6 + mid 6 + mid 6 | **18** | **18,30** |
 | **Combatente** | hig 8 + mid 6 + low 4 | **18** | **17,83** |
 | **Arcanista** | low 4 + mid 6 + hig 8 | **18** | **17,83** |
 
@@ -175,7 +175,7 @@ Aqui o problema não é estrutural — é que **entradas com a mesma probabilida
 | Entrada | Classe | Problema |
 | --- | --- | --- |
 | **Segundo Fôlego** (1d6 PV por uma **ação**, 1×/descanso) | Combatente | Uma ação de ataque vale ~12 de dano; 3,5 de cura por uma ação é **pior que não usar**. Armadilha pura. |
-| **Bênção** (+1 Moral Base, teto 8) | Druida | A Moral Base do Druida **já bate no teto 8 por volta do Nv 8–10** pela fórmula com `+2` (soma 18,30 ÷ 3 = 6,10 + 2 = 8,10). Bênção dá `+1` para uma estatística que ia chegar ao 8 sozinha. Quase morta; morta se rolada duas vezes. |
+| **Bênção** (+1 Moral Base, teto 8) | Arauto | A Moral Base do Arauto **já bate no teto 8 por volta do Nv 8–10** pela fórmula com `+2` (soma 18,30 ÷ 3 = 6,10 + 2 = 8,10). Bênção dá `+1` para uma estatística que ia chegar ao 8 sozinha. Quase morta; morta se rolada duas vezes. |
 | **Nova Proficiência** (Armas Leves) | Arcanista | A adaga usa **Mente 7,97**; a espada curta usa **INS 5,90**. O talento entrega uma arma **pior**. Armadilha. |
 | **Vigor** (duplicado) | Ladino | Duas entradas idênticas para o mesmo efeito fraco. |
 
@@ -237,7 +237,7 @@ Detalhe relacionado: o cap. 9 fixa **RD 1 para o Ladino**, mas armadura não exi
 ### D12 — Recuperação assimétrica: orçamento contra permissão
 
 - **Arcanista:** 8h de sono recupera **todos** os pontos de Mente. É um **orçamento diário** que o jogador controla.
-- **Druida:** cada descanso completo move a Moral **1 ponto** em direção à Base; o resto depende de "atos de devoção, a critério do Mestre".
+- **Arauto:** cada descanso completo move a Moral **1 ponto** em direção à Base; o resto depende de "atos de devoção, a critério do Mestre".
 
 O conjurador que paga **Moral** tem uma recuperação **~8× menor** que o que paga **Mente**, e o excedente é resolvido por **permissão do Mestre**. Isso é ruim duas vezes: desbalanceia as duas classes e transfere ao Mestre uma decisão que deveria ser do jogador.
 
@@ -248,7 +248,7 @@ O conjurador que paga **Moral** tem uma recuperação **~8× menor** que o que p
 
 ### D14 — O Combatente é obrigatório (consequência de D4)
 
-*Proteger* é o único talento de interposição do jogo e é exclusivo do Combatente. Uma party de Ladino + Especialista + Arcanista + Druida não tem **nenhuma** ferramenta contra foco de fogo. O sistema diz que "qualquer Origem pode seguir qualquer Classe", mas não que "qualquer composição é jogável" — e na prática não é.
+*Proteger* é o único talento de interposição do jogo e é exclusivo do Combatente. Uma party de Ladino + Especialista + Arcanista + Arauto não tem **nenhuma** ferramenta contra foco de fogo. O sistema diz que "qualquer Origem pode seguir qualquer Classe", mas não que "qualquer composição é jogável" — e na prática não é.
 
 ---
 
@@ -257,7 +257,7 @@ O conjurador que paga **Moral** tem uma recuperação **~8× menor** que o que p
 | Classe | Força real | Buraco | DPS | eHP | Índice de duelo |
 | --- | --- | --- | :---: | :---: | :---: |
 | **Combatente** | Melhor dano, melhor eHP, melhor armadura, única interposição | Tabela 75% numérica e **uma só porta de saída**; build dominante único (duas armas) | 11,9 | 5,4 | **64,0** |
-| **Druida** | Melhor soma de atributos útil, Moral 8, magia + corpo | Recuperação por permissão do Mestre; Bênção morta | 9,2 | 3,6 | **32,7** |
+| **Arauto** | Híbrido de fé: Moral 8, magia + corpo | Recuperação por permissão do Mestre; Bênção morta; teto de magia abaixo do Arcanista | 9,2 | 3,6 | **32,7** |
 | **Ladino** | Maior total de atributos, melhor Esquiva, melhor fora de combate | Pior contra armadura (D9); tabela gasta 25% em Vigor | 8,9 | 3,8 | **33,7** |
 | **Especialista** | Melhor Mente, melhor suporte de cena | **Nenhuma identidade de combate** — é um Combatente pior | 8,6 | 3,3 | **28,5** |
 | **Arcanista** | Maior teto (magia) e maior variedade | Morre em 0,8 rodada sob foco; 39% sem talento de classe | 9,2 | 2,4 | **22,1** |

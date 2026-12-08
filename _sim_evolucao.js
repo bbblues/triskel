@@ -192,7 +192,7 @@ const CLASSES = [
   { nome: 'Ladino', fis: 'mid-low', sen: 'hig', men: 'mid-hig', bonus: 'sen' },
   { nome: 'Especialista', fis: 'mid', sen: 'mid', men: 'hig', bonus: 'men' },
   { nome: 'Arcanista', fis: 'low', sen: 'mid', men: 'hig', bonus: 'men' },
-  { nome: 'Druida', fis: 'mid', sen: 'mid', men: 'mid', bonus: 'fis' },
+  { nome: 'Arauto', fis: 'mid', sen: 'mid', men: 'mid', bonus: 'fis' },
 ];
 
 const gradePorNome = (nome) => GRADES.find((g) => g.nome === nome);
@@ -215,7 +215,7 @@ function atributoDaClasse(classe, chave, nivel) {
 const DEFESA = [
   { nome: 'Combatente', base: 9, escudo: 2, rd: 6, armaduraFamiliar: true },
   { nome: 'Ladino', base: 9, escudo: 1, rd: 1, armaduraFamiliar: false },
-  { nome: 'Druida', base: 8, escudo: 1, rd: 3, armaduraFamiliar: false },
+  { nome: 'Arauto', base: 8, escudo: 1, rd: 3, armaduraFamiliar: false },
   { nome: 'Especialista', base: 8, escudo: 1, rd: 3, armaduraFamiliar: false },
   { nome: 'Arcanista', base: 8, escudo: 1, rd: 2, armaduraFamiliar: false },
 ];
@@ -339,7 +339,7 @@ const sinal = (x) => (x >= 0 ? '+' : '−') + Math.abs(x).toFixed(2).replace('.'
 /**
  * O cap. 9 publica o atributo com 2 decimais e deriva Vitalidade/Esquiva a partir
  * DESSE valor (é o que a premissa do §5 diz: "COR 7,97"). Arredondar aqui reproduz
- * o capítulo exatamente; sem isso a Vitalidade do Druida sai 29 em vez de 30.
+ * o capítulo exatamente; sem isso a Vitalidade do Arauto sai 29 em vez de 30.
  */
 const arred2 = (x) => Math.round(x * 100) / 100;
 
@@ -468,7 +468,7 @@ imprimirTabela(
     const e = esperadoClasse[classe.nome];
     const total = e.fis + e.sen + e.men;
     const moralBase =
-      classe.nome === 'Druida'
+      classe.nome === 'Arauto'
         ? `${Math.min(8, Math.floor(total / 3) + 2)} (+2 Devoção)`
         : String(Math.max(2, Math.min(8, Math.floor(total / 3))));
     return [classe.nome, n2(e.fis), n2(e.sen), n2(e.men), n2(total), moralBase];
@@ -601,12 +601,12 @@ conferir('§3 hig Nv 7', esperadoNoNivel(D12V, 3, 7), 7.6, 0.02);
 conferir('§4 Combatente COR Nv 7', atributoDaClasse(CLASSES[0], 'fis', 7), 7.6);
 conferir('§4 Combatente MEN Nv 7', atributoDaClasse(CLASSES[0], 'men', 7), 3.45);
 conferir('§4 Ladino MEN Nv 7', atributoDaClasse(CLASSES[1], 'men', 7), 5.8);
-conferir('§4 Druida COR Nv 3', atributoDaClasse(CLASSES[4], 'fis', 3), 4.17);
+conferir('§4 Arauto COR Nv 3', atributoDaClasse(CLASSES[4], 'fis', 3), 4.17);
 
 // §5, golpes até cair (publicados com 1 decimal, por isso a tolerância maior).
 conferir('§5 Combatente golpes', derivados[0].golpes, 6.3, 0.05);
 conferir('§5 Ladino golpes', derivados[1].golpes, 3.2, 0.05);
-conferir('§5 Druida golpes', derivados[2].golpes, 3.6, 0.05);
+conferir('§5 Arauto golpes', derivados[2].golpes, 3.6, 0.05);
 conferir('§5 Especialista golpes', derivados[3].golpes, 3.3, 0.05);
 conferir('§5 Arcanista golpes', derivados[4].golpes, 2.4, 0.05);
 

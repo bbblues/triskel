@@ -81,10 +81,10 @@ A **Classe** define o arquétipo, o papel no grupo, os treinos de ferramenta, a 
 | **Ladino** | Infiltração, precisão, mecanismos | +1 INS | COR 1d6; MEN **1d8 Vant.**; INS **1d12 Vant.** | Ladinagem/Armadilhas | — |
 | **Especialista** | Inteligência não mágica: conhecimento, alquimia, medicina, reparos | +1 MEN | COR 1d8; MEN **1d12 Vant.**; INS 1d8 | Alquimia, Medicina, Reparos | — |
 | **Arcanista** | Magia por estudo e disciplina | +1 MEN | COR **1d6 Desv.**; MEN **1d12 Vant.**; INS 1d8 | Fluência em 2 Formas | **Mente** |
-| **Druida** | Magia por fé, devoção e natureza | +1 COR ou INS | COR 1d8; MEN 1d8; INS 1d8 | Fluência em 2 Formas | **Moral** |
+| **Arauto** | Combate e magia por fé (híbrido) | +1 COR ou INS | COR 1d8; MEN 1d8; INS 1d8 | Fluência em 2 Formas | **Moral** |
 
 - **Nenhuma camada concede treino de arma:** todas as armas estão abertas a todos (Seção 1.4). A Classe concede treino de ferramenta (Ladino, Especialista) e fluência em Formas (conjuradores).
-- **O custo de magia é da classe:** Arcanista paga Mente; Druida paga Moral (Capítulo 7).
+- **O custo de magia é da classe:** Arcanista paga Mente; Arauto paga Moral (Capítulo 7).
 - **Detalhes, talentos e tabelas de progressão:** Capítulo 3.
 
 ---
@@ -97,9 +97,9 @@ Todos os atributos (**Corpo**, **Mente** e **Instinto**) operam em uma escala de
 2. **Bônus da Classe:** aplique o **`+1`** de atributo concedido pela sua classe (conforme a tabela acima). A **Origem não altera atributos**; o único ajuste na criação é o da classe.
 3. **Dados de Evolução:** anote na ficha, ao lado de cada atributo, o **Dado de Evolução** determinado pela sua classe (`1d6 Desv.`, `1d6`, `1d8`, `1d8 Vant.` ou `1d12 Vant.`). Esses dados serão usados sempre que você subir de nível.
 
-**Exemplo:** um jogador cria um **Anão Druida**. Distribui `2` em Corpo, `1` em Mente e `1` em Instinto. Aplica o `+1 Corpo` da classe, começando no Nível 1 com **COR 3, MEN 1, INS 1**. Anota os Dados de Evolução (`COR 1d8 | MEN 1d8 | INS 1d8`).
+**Exemplo:** um jogador cria um **Anão Arauto**. Distribui `2` em Corpo, `1` em Mente e `1` em Instinto. Aplica o `+1 Corpo` da classe, começando no Nível 1 com **COR 3, MEN 1, INS 1**. Anota os Dados de Evolução (`COR 1d8 | MEN 1d8 | INS 1d8`).
 
-**Moral Base e Inicial:** calcule sua **Moral Base** somando os três atributos permanentes e dividindo por 3, arredondado para baixo (**mínimo 2**, **teto 8**). **Druidas** somam `+2` ao resultado da divisão (`((COR + MEN + INS) ÷ 3) + 2`, teto 8). No Nível 1, todo personagem inicia com Moral atual igual à sua Moral Base (**2** para classes comuns; **3** para Druidas).
+**Moral Base e Inicial:** calcule sua **Moral Base** somando os três atributos permanentes e dividindo por 3, arredondado para baixo (**mínimo 2**, **teto 8**). **Arautos** somam `+2` ao resultado da divisão (`((COR + MEN + INS) ÷ 3) + 2`, teto 8). No Nível 1, todo personagem inicia com Moral atual igual à sua Moral Base (**2** para classes comuns; **3** para Arautos).
 
 **Nenhum atributo pode ultrapassar 8**. O **teto natural** de cada atributo é o valor máximo do seu Dado de Evolução: `1d6` para em **6**; `1d8`, `1d10` e `1d12` param em **8**.
 
@@ -137,16 +137,16 @@ A **Ocupação** é o ofício que o personagem exercia antes de se aventurar. Di
 ### 2.6 Valores Derivados
 
 - **Vitalidade Máxima:** **`10 + (3 × Corpo permanente)`**, somada a eventuais bônus de talentos como *Vigor*. Reduções temporárias de Corpo por Fome **não** reduzem sua Vitalidade máxima.
-- **Esquiva:** **`Base da classe + Instinto`** (+ bônus de escudo, – penalidades de armadura, conforme os Capítulos 5 e 6). As bases estão no Capítulo 6 (Combatente 9, Ladino 9, Druida 8, Especialista 8, Arcanista 8). Aplique depois os modificadores de Origem: **Pele Densa** impõe `–1`; **Pequeno** concede `+1` contra ataques à distância.
-- **Moral Base:** **`(COR + MEN + INS) ÷ 3`** arredondado para baixo, mínimo `2`, teto `8` (Druidas somam `+2` à fórmula, teto `8`).
+- **Esquiva:** **`Base da classe + Instinto`** (+ bônus de escudo, – penalidades de armadura, conforme os Capítulos 5 e 6). As bases estão no Capítulo 6 (Combatente 9, Ladino 9, Arauto 8, Especialista 8, Arcanista 8). Aplique depois os modificadores de Origem: **Pele Densa** impõe `–1`; **Pequeno** concede `+1` contra ataques à distância.
+- **Moral Base:** **`(COR + MEN + INS) ÷ 3`** arredondado para baixo, mínimo `2`, teto `8` (Arautos somam `+2` à fórmula, teto `8`).
 - **Capacidade de Carga:** **`2 + Corpo`** espaços sem mochila (+ **`5 + Corpo`** espaços com uma mochila de viagem).
 
-**Exemplo (Anão Druida):**
+**Exemplo (Anão Arauto):**
 
 | Valor | Cálculo | Resultado |
 | --- | --- | --- |
 | Vitalidade Máxima | `10 + 3×3` | **19** |
-| Esquiva | `8 (Druida) + 1` | **9** |
+| Esquiva | `8 (Arauto) + 1` | **9** |
 | Moral Base | `((3+1+1)÷3)+2` | **3** |
 | Carga | `2+3` | **5** (8 com mochila) |
 
@@ -170,10 +170,10 @@ O equipamento inicial vem da **Classe** (Capítulo 3). Adicione o **kit ou a fer
 
 ### 2.9 Exemplo de Criação
 
-**Anão Druida, Ocupação sorteada Curandeiro.**
+**Anão Arauto, Ocupação sorteada Curandeiro.**
 
 1. **Origem — Anão:** traços **Visão no Escuro** e **Resistência a Veneno**; proficiência **Kit de Reparos**; idiomas **Comum** e **Anão**.
-2. **Classe — Druida:** bônus `+1 COR ou INS` (escolho **COR**); dados **COR 1d8, MEN 1d8, INS 1d8**; **fluência em 2 Formas** (escolho **Vital** e **Carne**); custo de magia **Moral**; equipamento de Druida.
+2. **Classe — Arauto:** bônus `+1 COR ou INS` (escolho **COR**); dados **COR 1d8, MEN 1d8, INS 1d8**; **fluência em 2 Formas** (escolho **Vital** e **Carne**); custo de magia **Moral**; equipamento de Arauto.
 3. **Atributos:** base `2 COR, 1 MEN, 1 INS`; com o `+1 COR` da classe, fico com **COR 3, MEN 1, INS 1**. Anoto os dados de evolução. **Moral Base** `((3+1+1)÷3)+2 = 3`; **Moral atual 3**.
 4. **Ocupação — sorteada (`1d12` = 4): Curandeiro (provisória):** proficiência **Kit de Medicina**; Vantagem em primeiros socorros e diagnóstico; kit **Kit de Medicina** (1 espaço).
 5. **Valores derivados:** **Vitalidade 19**; **Esquiva 9**; **Carga 5** (8 com mochila).
@@ -184,7 +184,7 @@ O equipamento inicial vem da **Classe** (Capítulo 3). Adicione o **kit ou a fer
 | Campo | Valor |
 | --- | --- |
 | Origem | Anão |
-| Classe | Druida |
+| Classe | Arauto |
 | Ocupação | Curandeiro (sorteada) |
 | Atributos | COR 3, MEN 1, INS 1 |
 | Moral | 3 |

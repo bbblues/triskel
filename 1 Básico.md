@@ -28,19 +28,19 @@ Os atributos evoluem conforme o personagem sobe de nível, utilizando o **Dado d
 
 ### 1.3 Moral
 
-A **Moral (MOR)** representa força interior, convicção e resiliência espiritual. Segue a escala de **0 a 8** e flutua conforme as ações do personagem durante o jogo (Capítulo 8), sendo usada para resistir ao medo, influências mentais opressoras, testes de sorte, Intervenção Narrativa e conjuração druídica.
+A **Moral (MOR)** representa força interior, convicção e resiliência espiritual. Segue a escala de **0 a 8** e flutua conforme as ações do personagem durante o jogo (Capítulo 8), sendo usada para resistir ao medo, influências mentais opressoras, testes de sorte, Intervenção Narrativa e conjuração do Arauto.
 
 **Moral Base:** é o ponto de equilíbrio natural do personagem, calculado a partir dos valores **permanentes** dos seus três atributos:
 
 > **`Moral Base = (COR + MEN + INS) ÷ 3`** *(arredondado para baixo, mínimo **2** e máximo **8**)*
 
-- **Druidas** somam **`+2`** diretamente à fórmula — `((COR + MEN + INS) ÷ 3) + 2` (arredondado para baixo, mínimo **2** e teto **8**) — refletindo sua conexão com o sagrado, a natureza ou uma causa.
+- **Arautos** somam **`+2`** diretamente à fórmula — `((COR + MEN + INS) ÷ 3) + 2` (arredondado para baixo, mínimo **2** e teto **8**) — refletindo sua conexão com o sagrado, a natureza ou uma causa.
 - Reduções temporárias de atributos (Fome, Sede, Fadiga ou desgaste mental arcano) **não** alteram a Moral Base.
-- Todo personagem inicia a aventura com sua Moral atual igual à sua Moral Base (**2** para a maioria das classes no Nível 1; **3** para Druidas).
+- Todo personagem inicia a aventura com sua Moral atual igual à sua Moral Base (**2** para a maioria das classes no Nível 1; **3** para Arautos).
 
 **Equilíbrio no Descanso:** ao completar um **descanso completo (8 horas)**, a Moral atual do personagem caminha **1 ponto na direção da sua Moral Base** — sobe `+1` se estiver abaixo dela (recuperando-se de traumas ou gastos), ou desce `–1` se estiver acima dela (o ímpeto de euforia assenta). Ações narrativas marcantes e testes de sorte podem elevar a Moral acima da Base (até o teto `8`) ou derrubá-la até `0`.
 
-Quando a Moral atinge **0**, todos os testes de Moral são feitos com **Desvantagem**. **Druidas** com Moral 0 não podem conjurar magias normalmente (Capítulo 7).
+Quando a Moral atinge **0**, todos os testes de Moral são feitos com **Desvantagem**. **Arautos** com Moral 0 não podem conjurar magias normalmente (Capítulo 7).
 
 **Testes de sorte:** `d20 + Moral` contra uma CD definida pelo Mestre (normalmente 12 a 15). Representam a força do destino ou da convicção sobre eventos fortuitos.
 
@@ -54,7 +54,7 @@ Em Triskel não existem listas de perícias nem bônus numéricos por tarefa. Co
 - **Treinado — Vantagem:** se o personagem tem proficiência naquela atividade, ferramenta ou ofício, rola com **Vantagem**. O treino não libera a ação; ele melhora o resultado. Fora da magia, **não existe "sem proficiência = Desvantagem"**.
 - **Ferramentas e tarefas técnicas:** algumas tarefas exigem um kit (Alquimia, Ladinagem, Armadilhas, Medicina, Reparos). Sem o kit, a tarefa não pode ser tentada; com o kit e sem treino, rola-se normal; com o kit e treino, com **Vantagem** (Seção 4.3).
 - **Armas — todas, para todos:** não há proficiência de arma nem categoria que libere ou restrinja o uso. Qualquer personagem empunha qualquer arma do Capítulo 5. Cada arma tem um ou mais **atributos regentes** — a adaga, por exemplo, pode ser usada com **Mente** ou **Instinto**. O jogador escolhe, a cada ataque, qual atributo regente usar; o dano soma o atributo escolhido. Cabe ao jogador decidir o que funciona melhor com o personagem, não à classe.
-- **Magia — exclusiva de Arcanista e Druida:** as magias pertencem a **Formas**. Se o conjurador é **fluente** na Forma, conjura sem penalidade; se **não é fluente**, conjura com **Desvantagem** (e não soma Primor). Magia registrada no grimório/amuleto continua dando **Vantagem** (Capítulo 7). Nenhuma outra classe conjura.
+- **Magia — exclusiva de Arcanista e Arauto:** as magias pertencem a **Formas**. Se o conjurador é **fluente** na Forma, conjura sem penalidade; se **não é fluente**, conjura com **Desvantagem** (e não soma Primor). Magia registrada no grimório/amuleto continua dando **Vantagem** (Capítulo 7). Nenhuma outra classe conjura.
 - **Origem — escolhida:** o povo do personagem. O jogador escolhe e recebe o que aquela Origem traz — hoje **1 idioma**, **1 proficiência de ferramenta ou idioma** e **1–2 traços** (Capítulo 2). A Origem não concede bônus de atributo, treino de arma nem conjuração.
 - **Ocupação — sorteada:** o ofício exercido antes da aventura. O jogador **rola `1d12`** na tabela do Capítulo 2 e recebe o que aquela Ocupação trouxer. **Os bônus de Ocupação ainda não foram desenvolvidos** e ficam em branco por enquanto; a tabela do Capítulo 2 é provisória.
 - **Um bônus por vez:** se Classe, Origem e Ocupação cobrirem a mesma tarefa, aplique apenas uma **Vantagem** (a mais específica). Vantagens não se acumulam (Seção 1.1).
