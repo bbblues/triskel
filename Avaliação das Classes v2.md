@@ -8,6 +8,8 @@
 > **Nota de leitura.** A v1 foi escrita **antes** da fusão dos talentos de classe nas tabelas d20 (`8789e3f`). Onde ela fala em "Talento de Classe" (10–15% da tabela) ou em "75% numérico" no Combatente, o capítulo já mudou. Os números desta v2 são do capítulo atual; os da v1 ficam como registro do estado anterior.
 >
 > **Nota de atualização (2026-12-09):** o Capítulo 3 foi reescrito com **chassi + poço de 8 talentos (escolhe 5) + tabela de crescimento de 6 rolagens**. As seções 2 (Combatente) e 4 (Especialista) abaixo descrevem o diagnóstico que levou a essa estrutura; onde citam a tabela antiga, o capítulo atual já não a usa. Três regras mudaram depois desta avaliação: o `+1` do Combatente passou a ser **fixo em Corpo** (o build "Agilidade pura (+1 INS)" não existe mais; o equivalente é trocar os dados em todos os níveis, `COR 6,50 / INS 7,82`), a **interposição** deixou de ser regra geral — é chassi do Combatente e do Arauto — e o **escudo pesado** passou a exigir **Corpo 4**.
+>
+> **Nota de atualização (2026-12-10):** o Capítulo 3 fechou a *Defesa Astuta* na **opção A** — **Mente no lugar de Instinto**, sem o "maior entre" — e deu ao Especialista a *Armas de Mente* (`+1` de ataque com desarmado, adaga, cajado, sabre e espada curta; desarmado `1d6`); o Domínio virou uma escolha entre **Conhecimento** e **Astúcia**. A seção 4 abaixo mantém o diagnóstico e a tabela de 4.5 como registro: a Esquiva 17 e o eHP 3,89 continuam válidos; com o `+1` de ataque, o DPS sobe de ~8,3 para ~8,9.
 
 ---
 

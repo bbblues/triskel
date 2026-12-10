@@ -41,8 +41,8 @@ Cada arma tem um ou mais **atributos regentes** (tabela em 5.5). O ataque é `d2
 | Arco | Instinto |
 | Machado | Corpo |
 
-- **A escolha é do jogador:** a mesma adaga é arma de precisão para o Ladino (INS) e arma de estudo para o Especialista (MEN). O estilo vem do atributo que o personagem investiu, não da lista da classe.
-- **A classe não libera nem proíbe armas:** ela diferencia o combate por **chassi e talentos** — *Finesse*, *Versatilidade Marcial*, *Mente Afiada*, *Especialização*, *Golpe Poderoso* —, não por permissão.
+- **A escolha é do jogador:** a mesma adaga é arma de precisão para o Ladino (INS) e arma de Mente para o Especialista (MEN). O estilo vem do atributo que o personagem investiu, não da lista da classe.
+- **A classe não libera nem proíbe armas:** ela diferencia o combate por **chassi e talentos** — *Finesse*, *Versatilidade Marcial*, *Armas de Mente*, *Especialização*, *Golpe Poderoso* —, não por permissão.
 - **Armaduras** continuam reguladas pela exigência de **Corpo** (5.4). O **escudo pesado** é restrito ao **Combatente** e ao **Arauto** (exige **Corpo 4**), pelo chassi da classe (Capítulo 3).
 
 ---
@@ -59,7 +59,7 @@ Atividades técnicas dependem de **kit** e, de preferência, de **treino**:
 - **Reparos:** manutenção de armas e armaduras em campanha. Exige **Kit de Reparos**; treino dá **Vantagem**.
 - **Kits de ofício:** caça, forja, runas, lenhador, navegação, cozinha e montaria (**1 espaço, 5 po**). Não têm regras próprias: habilitam a tarefa do ofício e, com treino, concedem **Vantagem**.
 
-**Quem treina o quê:** o **Ladino** tem treino em **Ladinagem/Armadilhas**; o **Especialista**, em **Alquimia/Medicina/Reparos**. A **Origem** concede uma proficiência de ferramenta ou idioma; a **Ocupação** terá as suas (em desenvolvimento). **Armas não exigem treino** — nenhuma camada as concede ou restringe.
+**Quem treina o quê:** o **Ladino** tem treino em **Ladinagem/Armadilhas**; o **Especialista**, em **duas ferramentas à escolha** (Alquimia, Medicina, Reparos ou Ladinagem). A **Origem** concede uma proficiência de ferramenta ou idioma; a **Ocupação** terá as suas (em desenvolvimento). **Armas não exigem treino** — nenhuma camada as concede ou restringe.
 
 ---
 

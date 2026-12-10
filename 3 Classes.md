@@ -2,7 +2,7 @@
 
 Sua classe define seu arquétipo, seu papel no grupo e a forma como você cresce. Em Triskel, a classe tem **três camadas** — e cada uma responde a uma pergunta diferente:
 
-- **Chassi (Nível 1):** o que a classe **é**. Proficiências, recursos, a defesa estrutural, o pilar. Não se sorteia e não se escolhe: todo membro da classe tem.
+- **Chassi (Nível 1):** o que a classe **é**. Proficiências, recursos, a defesa estrutural, o pilar. Todo membro da classe tem — embora algumas classes abram **uma escolha** dentro do chassi (o **Domínio** do Especialista, o `+1` do Arauto).
 - **Poço de talentos (5 de 8):** o que **você escolheu ser** dentro da classe. Dois no Nível 1, mais um no Nível 4, no Nível 7 e no Nível 10. Sem repetição.
 - **Tabela de crescimento (6 rolagens):** o que o personagem **vira sem planejar**. Números e manias pequenas, rolados nos Níveis 2, 3, 5, 6, 8 e 9.
 
@@ -18,7 +18,7 @@ As cinco classes **não são iguais em combate, e não deveriam ser**. Cada uma 
 | --- | --- | --- | --- |
 | **Combatente** | Combate | Segura a linha, interpõe-se, decide a luta | Fora do combate |
 | **Ladino** | Exploração e precisão | Entra onde ninguém entra; acerta onde a armadura pesa | Combate aberto, resistência |
-| **Especialista** | Conhecimento e lábia | Lê a cena, provoca, prepara, negocia | Dano bruto, resistência |
+| **Especialista** | Astúcia ou conhecimento | Lê a cena, provoca, prepara, negocia | Dano bruto, resistência |
 | **Arcanista** | Magia | Efeito sob medida, a qualquer distância | Corpo, Moral |
 | **Arauto** | Fé e hibridismo | Combate **e** magia no mesmo personagem | Não é o melhor em nenhum dos dois |
 
@@ -53,11 +53,11 @@ As cinco classes **não são iguais em combate, e não deveriam ser**. Cada uma 
 | --- | --- | :---: | --- | --- | --- |
 | **Combatente** | +1 COR | **9** | Linha de frente, armas e armaduras | 8 talentos de combate | — |
 | **Ladino** | +1 INS | **9** | Infiltração, precisão, mecanismos | 8 talentos de precisão | — |
-| **Especialista** | +1 MEN | **8** (maior de INS/MEN) | Astúcia, lábia, preparo, apoio | 8 talentos de astúcia | — |
+| **Especialista** | +1 MEN | **8** (usa Mente) | Astúcia ou conhecimento; luta com Mente | 8 talentos de astúcia | — |
 | **Arcanista** | +1 MEN | **8** | Magia por estudo e disciplina | 8 talentos de magia | **Mente** |
 | **Arauto** | +1 COR ou INS | **8** | Combate e magia por fé (híbrido) | 8 talentos de fé | **Moral** |
 
-**Vitalidade e Esquiva.** A fórmula é a mesma para todas as classes e está no Capítulo 2 (§2.6). O que muda por classe é a **base de Esquiva** — a coluna acima — e, no Especialista, o atributo usado (*Defesa Astuta*, 3.3). As fichas abaixo não repetem esses valores: registram só o que é exclusivo da classe.
+**Vitalidade e Esquiva.** A fórmula é a mesma para todas as classes e está no Capítulo 2 (§2.6). O que muda por classe é a **base de Esquiva** — a coluna acima — e, no Especialista, o atributo usado (**Mente** no lugar de Instinto, *Defesa Astuta*, 3.3). As fichas abaixo não repetem esses valores: registram só o que é exclusivo da classe.
 
 **Armas:** qualquer personagem usa qualquer arma. Não existe treino de arma nem categoria que libere ou restrinja o uso: o que define o ataque é o **atributo regente** da arma, escolhido pelo jogador a cada golpe (Capítulos 1 e 5).
 
@@ -159,7 +159,7 @@ Aventureiro ágil, furtivo e oportunista. O Ladino entra onde ninguém entra, ab
 | 6–7 | **Especialização em Dano** — `+1` de dano com armas que usem Instinto (máx. `+3`). |
 | 8–9 | **Especialização em Ataque** — `+1` de ataque com armas que usem Instinto (máx. `+3`). |
 | 10–11 | **Treino Intensivo** — 1 teste extra de evolução, usando o dado que o atributo tiver naquele nível. |
-| 12–13 | **Nova Proficiência** — ganhe proficiência em uma ferramenta ou idioma (à escolha). |
+| 12–13 | **Esquivo** — `+1` de Esquiva contra armas de **perfuração**. |
 | 14–15 | **Pé Leve** — você ignora terreno difícil natural e não sofre Desvantagem em furtividade por usar armadura de couro. |
 | 16–17 | **Golpe Certeiro** — `+1` de dano quando ataca com Vantagem (máx. `+2`). |
 | 18–19 | **Recarga Rápida** — você pode usar sua reação para recarregar uma besta. |
@@ -176,20 +176,22 @@ Aventureiro ágil, furtivo e oportunista. O Ladino entra onde ninguém entra, ab
 
 ### 3.3 Especialista (o Astuto)
 
-> *"Ele não vence porque bate mais forte. Vence porque sabe onde bater — e porque a luta começa antes do primeiro golpe."*
+> *"Ele não vence porque bate mais forte. Vence porque a luta começa na cabeça — e ele já estava lá."*
 
-Erudito de rua, alquimista, médico de campo, estrategista e golpista. O Especialista é o único **não-conjurador que luta com Mente**: ele lê o adversário, provoca, prepara a cena e transforma a cabeça em arma. Fora do combate é o homem que descobre, negocia, falsifica, cura e conserta. Em combate, ele não é o dano — é o controle, a leitura e o contra-ataque.
+O Especialista é o **não-conjurador que luta com Mente**. Não é, por padrão, um estudioso de biblioteca: é o sujeito que lê a pessoa à frente — o que ela quer, o que teme, o que vai fazer — e transforma essa leitura em arma. Ele provoca, negocia, blefa, prepara o terreno e encontra o ângulo que ninguém viu. Em combate, a Mente é ataque, defesa e contra-ataque: ele acerta onde o outro não protege, esquiva lendo o movimento e pune cada erro. O preço é o corpo — pouca Vitalidade, pouca RD e nenhuma magia.
 
 - **Bônus Inicial:** +1 em Mente
 - **Dados de Evolução:** Corpo **`1d8`** | Mente **`1d12++`** | Instinto **`1d8`**
 
 **Chassi (Nível 1)**
 
-- **Astúcia** *(pilar)*: Vantagem em testes de **Mente fora de combate** nas situações do astuto — lábia e blefe, disfarce, jogo e aposta, mercado negro e suborno, leitura de pessoas, falsificação, mapas e rotas, venenos e doses. Este é o **Domínio** da classe; nenhum talento abre um segundo.
-- **Mente Afiada:** pode usar **Mente** como atributo regente de qualquer arma de **uma mão**. Com armas de duas mãos, pode usar Mente, mas o ataque é feito com **Desvantagem**.
-- **Defesa Astuta:** sua Esquiva usa o **maior entre Instinto e Mente** (em vez de só Instinto), desde que você **possa ver** o atacante. Contra surpresa, área ou ataque pelas costas, vale a fórmula normal.
-- **Golpe de Estudo:** quando um oponente erra um ataque corpo a corpo contra você, você pode usar sua reação para contra-atacar usando **Mente** (arma de uma mão).
-- **Ferramentas:** Alquimia, Medicina Avançada e Reparos.
+- **Domínio do Especialista** *(pilar — escolha um no Nível 1)*: sua proficiência de classe é uma das duas lentes abaixo. A escolha não muda depois e é o **Domínio** da classe; nenhum talento abre um segundo.
+  - **Astúcia:** Vantagem em testes de **lábia, comércio, diplomacia, sobrevivência no ermo, investigação, rastreamento, disfarce e jogo** — com o atributo que a abordagem pedir (**Mente** ou **Instinto**).
+  - **Conhecimento:** Vantagem em testes de **Mente** para **medicina, natureza, heráldica, história** e para **identificar ou decifrar** o que a cena mostra (símbolos, substâncias, criaturas, linhagens). Você ganha **1 idioma extra** e, se ainda não tiver, **proficiência com o Kit de Medicina**.
+- **Armas de Mente:** o **desarmado**, a **adaga**, o **cajado**, o **sabre** e a **espada curta** são as suas armas de Mente. Com elas, você usa **Mente** como atributo regente e recebe **`+1` de ataque**; seu **desarmado** causa `1d6` (em vez de `1d4`). **Armas improvisadas** (garrafa, cadeira, remo, pedra) também contam como armas de Mente: o Mestre define o dano, normalmente `1d6`.
+- **Defesa Astuta:** sua **Esquiva** usa **Mente** no lugar de Instinto, desde que você **possa ver** o atacante. Contra surpresa, área ou ataque pelas costas, a leitura não ajuda: vale a fórmula normal (Instinto).
+- **Golpe de Estudo:** quando um oponente erra um ataque corpo a corpo contra você, você pode usar sua reação para contra-atacar com uma **arma de Mente**.
+- **Ferramentas:** proficiência em **duas** das seguintes: Alquimia, Medicina, Reparos ou Ladinagem.
 
 #### Poço de Talentos — escolha 5 de 8
 
@@ -199,35 +201,34 @@ Erudito de rua, alquimista, médico de campo, estrategista e golpista. O Especia
 | **Olho Tático** | 1 | Ação: um aliado que possa ouvir você tem **Vantagem** no próximo ataque contra um alvo que você vê. | Quando um único golpe do aliado decide a rodada. |
 | **Improviso** | 2,5 | `1×`/combate, ação: arremessa um frasco ou objeto — `2d6` em área **Perto** **ou** uma nuvem que impõe **Desvantagem** por 2 rodadas. | Quando há vários inimigos juntos ou um corredor estreito. |
 | **Ponto Fraco** | 2 | `1×`/combate, ao acertar um ataque usando **Mente**, o golpe ignora completamente a RD do alvo. | Contra armadura alta, construtos e qualquer coisa que dependa de RD. |
-| **Médico de Guerra** | 1,5 S | Ao prestar apoio médico após o combate (Capítulo 6), garante sucesso automático na salvaguarda de sobrevivência se o aliado tiver apenas 1 ponto de ferimento; com mais ferimentos, ele rola com **Vantagem** e `+2`. | Quando alguém caiu e o grupo não tem cura mágica. |
+| **Mão Firme** | 1 | `+1` de dano com **armas de Mente**. | Quando o contra-ataque e o *Ponto Fraco* já resolvem, mas falta dano. |
+| **Contra-Golpe** | 1,5 | Quando usa *Golpe de Estudo*, o contra-ataque é feito com **Vantagem**. | Quando o inimigo erra e você não pode desperdiçar o troco. |
 | **Dose Dupla** | 1 S | Sempre que obtiver sucesso no preparo alquímico durante um descanso longo, produz 2 doses em vez de 1 (ou 3 em caso de Triunfo). | Quando o grupo depende de venenos, bombas ou tônicos. |
 | **Plano de Contingência** | 2 S | `1×`/sessão, você pode fazer uma **Intervenção Narrativa** (Capítulo 8) sem gastar 1 ponto de Moral. | Quando a solução depende de um detalhe que "você já tinha previsto". |
-| **Mão Firme** | 1 | `+1` de dano com armas que usam **Mente**. | Quando o contra-ataque e o *Ponto Fraco* já resolvem, mas falta dano. |
 
-*Sugestão para quem chega sem ideia:* **Provocar + Mão Firme** (provocador) ou **Olho Tático + Médico de Guerra** (apoiador).
+*Sugestão para quem chega sem ideia:* **Provocar + Contra-Golpe** (provocador) ou **Olho Tático + Plano de Contingência** (apoiador).
 
 #### Tabela de Crescimento — 6 rolagens (`1d20`)
 
 | `1d20` | Entrada |
 | :---: | --- |
 | 1–3 | **Vigor** — `+4` Vitalidade máxima. |
-| 4–6 | **Especialização em Dano** — `+1` de dano com armas que usem Mente ou com venenos que você preparar (máx. `+3`). |
-| 7–9 | **Especialização em Ataque** — `+1` de ataque com armas que usem Mente (máx. `+3`). |
+| 4–6 | **Especialização em Dano** — `+1` de dano com **armas de Mente** ou com venenos que você preparar (máx. `+3`). |
+| 7–9 | **Especialização em Ataque** — `+1` de ataque com **armas de Mente** (máx. `+3`). |
 | 10–11 | **Treino Intensivo** — 1 teste extra de evolução, usando o dado que o atributo tiver naquele nível. |
 | 12–13 | **Nova Proficiência** — ganhe proficiência em uma ferramenta ou idioma (à escolha). |
 | 14–15 | **Mente Preparada** — ganhe Vantagem em salvaguardas de Mente ou Moral (à escolha; pode pegar uma vez para cada). |
 | 16–17 | **Kit de Campo** — `+4` espaços de carga; `1×`/descanso, produz um item mundano de até 1 po que caiba no bolso. |
-| 18–20 | **Erudição** — ganhe proficiência em um idioma ou ferramenta **e** `+1` de Moral Base (até o teto 8). |
+| 18–20 | **Língua Solta** — `1×`/sessão, faça uma pergunta ao Mestre sobre uma pessoa, grupo ou lugar; ele responde com uma pista verdadeira (curta, e não necessariamente completa). |
 
 **Equipamento Inicial**
 
-- Uma arma de uma mão à escolha (com *Mente Afiada*, qualquer uma serve).
-- Um kit à escolha: Kit de Alquimia, Kit de Reparos, Kit de Medicina ou 3 bandagens + 1 Tônico Restaurador.
+- Uma **arma de Mente** à escolha — adaga, cajado, sabre ou espada curta — e uma adaga de reserva.
+- Um kit à escolha: Kit de Alquimia, Kit de Reparos, Kit de Medicina, Kit de Ladinagem ou 3 bandagens + 1 Tônico Restaurador.
+- Armadura de couro (`RD 1`) **ou** escudo leve (`+1` Esquiva).
 - Roupas de viajante, cantil, kit de suprimentos (2 dias), 10 peças de prata.
 
-**Fronteira com o Ladino:** o Ladino entra pela janela; o Especialista entra pela porta da frente com uma história convincente. **Fronteira com o Arcanista:** magia é efeito; astúcia é lábia, preparo e leitura. **Fronteira com o Combatente:** força contra cabeça — e, no combate, o Especialista vence pela defesa e pelo contra-ataque, não pelo dano.
-
-> **Nota de nome.** "Especialista" é genérico; **Astuto** é o nome que o conceito pede. A mecânica não depende disso — é uma troca de título, não de regra.
+**Fronteira com o Ladino:** o Ladino entra pela janela; o Especialista entra pela porta da frente com uma história convincente. **Fronteira com o Arcanista:** o Arcanista estuda as Formas; o Especialista estuda a cena — gente, terreno, símbolos e substâncias. Magia é efeito; conhecimento e astúcia são o que se faz com o mundo. **Fronteira com o Combatente:** força contra cabeça — e, no combate, o Especialista vence pela defesa e pelo contra-ataque, não pelo dano bruto.
 
 ---
 

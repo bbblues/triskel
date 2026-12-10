@@ -91,7 +91,7 @@ A **Esquiva** representa a dificuldade de ser atingido em combate e é calculada
 
 Exceções e modificadores:
 
-- **Especialista:** a *Defesa Astuta* (Capítulo 3) usa o **maior entre Instinto e Mente** no lugar de Instinto, desde que o personagem possa ver o atacante. Contra surpresa, área ou ataque pelas costas, vale a fórmula normal.
+- **Especialista:** a *Defesa Astuta* (Capítulo 3) usa **Mente** no lugar de Instinto, desde que o personagem possa ver o atacante. Contra surpresa, área ou ataque pelas costas, vale a fórmula normal.
 - **Origens:** aplique os modificadores descritos na Origem. **Pele Densa** (Fomoriano) impõe `–1`; **Pequeno** (Halfling) concede `+1` contra ataques à distância.
 - **Armaduras** **não** aumentam a Esquiva — elas protegem exclusivamente por meio da **RD**.
 

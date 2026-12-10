@@ -79,7 +79,7 @@ A **Classe** define o arquétipo, o papel no grupo, os treinos de ferramenta, a 
 | --- | --- | --- | --- | --- | --- |
 | **Combatente** | Linha de frente, armas e armaduras | +1 COR | COR **`1d12++`**; MEN **`1d6--`**; INS **`1d8`** — COR/INS invertíveis a cada nível | — (armas não exigem treino) | — |
 | **Ladino** | Infiltração, precisão, mecanismos | +1 INS | COR `1d6`; MEN **`1d8++`**; INS **`1d12++`** | Ladinagem/Armadilhas | — |
-| **Especialista** | Astúcia, lábia, preparo e apoio | +1 MEN | COR `1d8`; MEN **`1d12++`**; INS `1d8` | Alquimia, Medicina, Reparos | — |
+| **Especialista** | Astúcia ou conhecimento; luta com Mente | +1 MEN | COR `1d8`; MEN **`1d12++`**; INS `1d8` | 2 ferramentas à escolha | — |
 | **Arcanista** | Magia por estudo e disciplina | +1 MEN | COR **`1d6--`**; MEN **`1d12++`**; INS `1d8` | Fluência em 2 Formas | **Mente** |
 | **Arauto** | Combate e magia por fé (híbrido) | +1 COR ou INS | COR `1d8`; MEN `1d8`; INS `1d8` | Fluência em 2 Formas | **Moral** |
 
@@ -140,7 +140,7 @@ A **Ocupação** é o ofício que o personagem exercia antes de se aventurar. Di
 As fórmulas abaixo são **as mesmas para todas as classes**. A classe só altera a **base de Esquiva** (Capítulo 3); o Especialista é a única exceção de atributo (*Defesa Astuta*).
 
 - **Vitalidade Máxima:** **`10 + (3 × Corpo permanente)`**, somada a eventuais bônus de talentos como *Vigor*. Reduções temporárias de Corpo por Fome **não** reduzem sua Vitalidade máxima.
-- **Esquiva:** **`Base da classe + Instinto`** (+ bônus de escudo, – `2` por ponto de Corpo faltante na armadura ou no escudo, conforme os Capítulos 5 e 6). A base de cada classe está na visão geral do Capítulo 3 e na seção 6.9. **Especialista:** a *Defesa Astuta* usa o **maior entre Instinto e Mente** no lugar de Instinto, desde que você **possa ver** o atacante; contra surpresa, área ou ataque pelas costas, vale a fórmula normal. **Origens:** **Pele Densa** impõe `–1`; **Pequeno** concede `+1` contra ataques à distância.
+- **Esquiva:** **`Base da classe + Instinto`** (+ bônus de escudo, – `2` por ponto de Corpo faltante na armadura ou no escudo, conforme os Capítulos 5 e 6). A base de cada classe está na visão geral do Capítulo 3 e na seção 6.9. **Especialista:** a *Defesa Astuta* usa **Mente** no lugar de Instinto, desde que você **possa ver** o atacante; contra surpresa, área ou ataque pelas costas, vale a fórmula normal. **Origens:** **Pele Densa** impõe `–1`; **Pequeno** concede `+1` contra ataques à distância.
 - **Moral Base:** **`(COR + MEN + INS) ÷ 3`** arredondado para baixo, mínimo `2`, teto `8` (Arautos somam `+2` à fórmula, teto `8`).
 - **Capacidade de Carga:** **`2 + Corpo`** espaços sem mochila (+ **`5 + Corpo`** espaços com uma mochila de viagem).
 

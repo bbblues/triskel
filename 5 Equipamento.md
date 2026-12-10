@@ -202,7 +202,7 @@ Apenas um armeiro profissional em cidade pode restaurar pontos de RD já perdido
 
 ### 5.7 Venenos e Remédios
 
-Venenos e remédios não são vendidos prontos em lojas comuns — são fabricados com um **Kit de Alquimia** em duas etapas: **extração** (durante a exploração) e **preparo** (durante um descanso longo). Sem treino em Alquimia, só os compostos simples (CD 12) podem ser preparados; com treino, todos os compostos e **Vantagem** nas duas etapas. O **Especialista** rola com **Vantagem**.
+Venenos e remédios não são vendidos prontos em lojas comuns — são fabricados com um **Kit de Alquimia** em duas etapas: **extração** (durante a exploração) e **preparo** (durante um descanso longo). Sem treino em Alquimia, só os compostos simples (CD 12) podem ser preparados; com treino, todos os compostos e **Vantagem** nas duas etapas. O **Especialista** que escolhe **Alquimia** entre as suas ferramentas rola com **Vantagem**.
 
 **Criando novos compostos:** o jogador pode propor compostos diferentes dos listados; o Mestre define a CD com base na tabela abaixo e eventuais ingredientes raros.
 

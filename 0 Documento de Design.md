@@ -46,7 +46,7 @@ A pergunta que o design responde: **como um grupo de aventureiros comuns resolve
 | **Evolução** | Nove rolagens (níveis 2–10). Se o dado superar o valor atual, `+1`. | 2.7, 8.4 |
 | **Moral** | 0–8. Base = `(COR+MEN+INS)÷3`, mínimo 2, teto 8; Arauto `+2`. Descanso move 1 ponto para a Base. Moral 0 = Desvantagem em testes de Moral. | 1.3, 8.2 |
 | **Vitalidade** | `10 + 3×COR` (+ talentos). Não há Vitalidade por nível. | 2.6 |
-| **Esquiva** | Base da classe (9 Combatente/Ladino; 8 Arauto/Especialista/Arcanista) + INS + escudo − 2 por ponto de COR faltante na armadura. **Especialista:** usa o maior entre INS e MEN (*Defesa Astuta*). | 2.6, 6.9 |
+| **Esquiva** | Base da classe (9 Combatente/Ladino; 8 Arauto/Especialista/Arcanista) + INS + escudo − 2 por ponto de COR faltante na armadura. **Especialista:** usa **Mente** no lugar de Instinto (*Defesa Astuta*). | 2.6, 6.9 |
 | **RD** | Armadura + Armadura Familiar + Origem; **teto 8**. Todo golpe que acerta causa ao menos **1** de dano. | 5.4, 6.10 |
 | **Proficiência** | Treino = Vantagem; sem treino = normal. Armas: todas abertas, ataque pelo **atributo regente** escolhido pelo jogador. Só a magia pune a falta de fluência (Desvantagem). | 1.4, 4 |
 | **Magia** | Sete Formas; CD 8–21; registrada = Vantagem; sem fluência na Forma = Desvantagem; falha custa 1; Desastre custa 1 + 1 Moral (Arauto: 2 Moral). | 7.2 |
@@ -125,7 +125,7 @@ O documento não finge que o sistema está fechado. O que segue **não** é inva
 
 | Tensão | O problema | Onde |
 | --- | --- | --- |
-| **Domínio de classe** | O Especialista (*Astúcia*) ainda cobre um leque amplo de **Mente fora de combate** — lábia, disfarce, leitura, falsificação, mapas, venenos —, o que beira "perícias: sim" e esvazia a Vantagem situacional da Ocupação. O Ladino foi reduzido a uma lista nomeada de ladinagem (*Domínio da Ladinagem*). | 3.2, 3.3, 1.4 |
+| **Domínio de classe** | O Especialista (*Conhecimento/Astúcia*) cobre um leque amplo de **Mente fora de combate** — lábia, disfarce, leitura, falsificação, mapas, venenos, medicina, história —, o que beira "perícias: sim" e esvazia a Vantagem situacional da Ocupação. A escolha entre os dois campos separa os pacotes, mas cada um continua largo. O Ladino foi reduzido a uma lista nomeada de ladinagem (*Domínio da Ladinagem*). | 3.2, 3.3, 1.4 |
 | **Orçamento das Origens** | Não há moeda comum: o Fomoriano tem RD 1 permanente; o Humano, duas proficiências que quase nunca rolam. | 2.2 |
 | **Raridade dos itens** | O pilar diz "itens raros"; o cap. 7 lista itens de raridade **Comum**. | 7.9, §2 |
 | **Nomes** | "Combatente" e "Especialista" são genéricos; **Arauto** substituiu "Druida" para nomear o híbrido de fé, e "Fomoriano" e "Shide" são os últimos nomes de cenário no núcleo. | 2.2, 3 |

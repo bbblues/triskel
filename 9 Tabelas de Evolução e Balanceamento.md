@@ -118,7 +118,7 @@ Premissas: base por classe, escudo leve (+1) para os demais, escudo pesado (+2, 
 | **Combatente** | 7,97 | **34** | 16,9 | 6 | **5,4** | **6,3** |
 | **Ladino** | 5,03 | 25 | 17,97 | 1 | 7,7 | 3,2 |
 | **Arauto** | 6,50 | 30 | 15,9 | 3 | 7,9 | 3,8 |
-| **Especialista** | 5,90 | 28 | 14,9 | 3 | 8,4 | 3,3 |
+| **Especialista** | 5,90 | 28 | 17,0 | 3 | 8,9 | 3,9 |
 | **Arcanista** | 3,96 | 22 | 14,9 | 2 | 9,1 | **2,4** |
 
 **Alvo do triângulo:** o Combatente toma ~30% menos dano por ataque que o Ladino (5,4 vs 7,7) e cai ~2x mais devagar. Contra **maça** o Ladino quase empata (8,25 vs 7,2) e contra **malho** empata (8,25 vs 8,4) — a contusão é o contrapeso do RD.
@@ -143,7 +143,7 @@ Premissas: base por classe, escudo leve (+1) para os demais, escudo pesado (+2, 
 **Fechado:**
 - Escada de grades `1d6-- / 1d6 / 1d8 / 1d8++ / 1d12++`, alvos 4/5/6/7/8.
 - Teto natural = valor máximo do dado; teto global 8; fim do "teto 6" como exceção.
-- Esquiva = base da classe + INS + escudo − 2 × Corpo faltante; base 9/9/8/8/8. **Especialista:** usa o maior entre INS e MEN (*Defesa Astuta*).
+- Esquiva = base da classe + INS + escudo − 2 × Corpo faltante; base 9/9/8/8/8. **Especialista:** usa **Mente** no lugar de INS (*Defesa Astuta*).
 - **Sem teto de Esquiva** — o maior valor do jogo é ~18 (Ladino).
 - Escada de exigência de Corpo: `RD 1→1 · 2→3 · 3→5 · 4→7 · 5→8`; Armadura Familiar ignora 1.
 - Dois escudos: leve +1 (todos), pesado +2 (chassi do Combatente e do Arauto, **exige Corpo 4**); ambos ocupam uma mão.
@@ -151,7 +151,7 @@ Premissas: base por classe, escudo leve (+1) para os demais, escudo pesado (+2, 
 - Contusão: `min(max(0, COR − 2), teto da arma)` — desarmado/cajado 1, tacape/mangual 2, maça/martelo 3, **malho 5**.
 - **RD total máximo 8** (armadura + Armadura Familiar + Origem).
 - **`mid-low` = 1d6** (alvo 5,03) e **`hig` = 1d12++** (alvo 7,97).
-- Ladino com a mesma resistência do Especialista/Arauto (~3,2–3,8 golpes) — **intencional**.
+- Ladino com a mesma resistência do Especialista/Arauto (~3,2–3,9 golpes) — **intencional**.
 - Dano mínimo de 1 por golpe.
 - Acerto exige **igualar ou superar** a Esquiva.
 - **Armas:** todas abertas a todas as classes; ataque = `d20 + atributo regente` escolhido pelo jogador. Não há proficiência, categoria ou restrição de arma.
