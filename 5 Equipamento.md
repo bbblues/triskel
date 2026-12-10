@@ -130,7 +130,7 @@ Cada armadura exige um valor mínimo de **Corpo**; se o personagem não atender 
 | **Escudo** | **Bônus Esquiva** | **Quem pode usar** | **Custo** |
 | --- | --- | --- | --- |
 | Leve | +1 | qualquer personagem | 5 po |
-| Pesado | +2 | **Combatente** e **Arauto** (talento *Escudo Pesado*, Capítulo 3) | 18 po |
+| Pesado | +2 | **Combatente** e **Arauto** (Corpo 4) | 18 po |
 
 ---
 
@@ -185,7 +185,7 @@ Um personagem adjacente pode gastar sua ação em um teste de **Instinto CD 12**
 
 #### Duas Armas
 
-Um personagem pode empunhar duas armas de uma mão. Ao atacar, pode fazer dois ataques: o primeiro é normal e o segundo sofre **Desvantagem**. Após realizar o segundo ataque, o personagem **perde sua reação** até o início do seu próximo turno. *(Combatentes com Ambidestria ignoram essa penalidade.)*
+Um personagem pode empunhar duas armas de uma mão. Ao atacar, pode fazer dois ataques: o primeiro é normal e o segundo sofre **Desvantagem**. Após realizar o segundo ataque, o personagem **perde sua reação** até o início do seu próximo turno. *(O talento **Ambidestria** do Combatente remove apenas a perda da reação; a Desvantagem do segundo ataque continua.)*
 
 ---
 

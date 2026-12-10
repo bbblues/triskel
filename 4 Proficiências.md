@@ -42,8 +42,8 @@ Cada arma tem um ou mais **atributos regentes** (tabela em 5.5). O ataque é `d2
 | Machado | Corpo |
 
 - **A escolha é do jogador:** a mesma adaga é arma de precisão para o Ladino (INS) e arma de estudo para o Especialista (MEN). O estilo vem do atributo que o personagem investiu, não da lista da classe.
-- **A classe não libera nem proíbe armas:** ela diferencia o combate por talentos — *Especialização*, *Golpe Poderoso*, *Finesse*, *Versatilidade Marcial* —, não por permissão.
-- **Armaduras** continuam reguladas pela exigência de **Corpo** (5.4). O **escudo pesado** é restrito ao **Combatente** e ao **Arauto**, pelo talento *Escudo Pesado* (Capítulo 3).
+- **A classe não libera nem proíbe armas:** ela diferencia o combate por **chassi e talentos** — *Finesse*, *Versatilidade Marcial*, *Mente Afiada*, *Especialização*, *Golpe Poderoso* —, não por permissão.
+- **Armaduras** continuam reguladas pela exigência de **Corpo** (5.4). O **escudo pesado** é restrito ao **Combatente** e ao **Arauto** (exige **Corpo 4**), pelo chassi da classe (Capítulo 3).
 
 ---
 

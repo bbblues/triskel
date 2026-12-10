@@ -4,6 +4,10 @@
 **Status:** documento de trabalho. **Não é regra** e **não é o capítulo 9**: não decide número nenhum. Ele audita o que os capítulos 3 e 9 afirmam e aponta onde a conta não fecha.
 **Relação com os outros documentos:** o capítulo 9 continua sendo a autoridade numérica. Este texto é a pergunta que se faz *antes* de mexer nele; as correções propostas estão em [Proposta de Talentos e Classes](Proposta%20de%20Talentos%20e%20Classes.md).
 
+> **Nota de atualização (2026-12-08):** este diagnóstico foi escrito antes da fusão dos talentos de classe nas tabelas d20 (`8789e3f`). Onde ele cita "Talento de Classe" ou "75% numérico" no Combatente, o capítulo já mudou. A leitura de jogabilidade atualizada — com a inversão de Corpo/Instinto já no cap. 3 e a virada do Especialista — está em [Avaliação das Classes v2](Avaliação%20das%20Classes%20v2.md).
+>
+> **Nota de atualização (2026-12-09):** o capítulo 3 foi reescrito com **chassi + poço de 8 talentos (escolhe 5) + tabela de crescimento de 6 rolagens**. Os diagnósticos **D1–D3** descrevem o estado anterior (tabela 100% sorteada); a estrutura nova resolve a falta de escolha e a assimetria dos talentos iniciais. Os números de atributos do cap. 9 seguem válidos; os derivados com talentos serão medidos à parte.
+
 ---
 
 ## 0. Método e premissas
@@ -32,7 +36,7 @@ Li os capítulos 0–9 e recalculei a matemática do capítulo 9 de forma indepe
 
 Antes da crítica, o que eu não mexeria:
 
-1. **A escada de grades `1d6 Desv. / 1d6 / 1d8 / 1d8 Vant. / 1d12 Vant.`** com alvos 4/5/6/7/8 é o melhor pedaço do sistema. Ela é monotônica, desacelera no teto e produz exatamente o comportamento que o cap. 9 descreve. Não é opinião: os desvios são ≤ 0,10 e o espaçamento entre grades é quase uniforme (1,07 · 0,87 · 1,04 · 1,03).
+1. **A escada de grades `1d6-- / 1d6 / 1d8 / 1d8++ / 1d12++`** com alvos 4/5/6/7/8 é o melhor pedaço do sistema. Ela é monotônica, desacelera no teto e produz exatamente o comportamento que o cap. 9 descreve. Não é opinião: os desvios são ≤ 0,10 e o espaçamento entre grades é quase uniforme (1,07 · 0,87 · 1,04 · 1,03).
 2. **O teto de RD 8 com dano mínimo 1.** É a decisão que impede o sistema de travar. Está certa e está bem justificada.
 3. **A tripla moeda de armas (contusão fura RD, perfuração sangra, corte é neutro).** A *ideia* é excelente e resolve "armadura vira imunidade" sem magia. A *execução* está torta (D9), mas o desenho é bom.
 4. **A Moral como eixo narrativo** e o Triunfo/Desastre amarrado a ela. É a melhor ideia de identidade do sistema: a sorte mexe no personagem, não no número.

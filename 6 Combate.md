@@ -31,7 +31,9 @@ O Mestre escolhe o método mais adequado ao início de cada confronto:
 
 Uma vez por rodada, um personagem pode usar sua **reação** fora do seu turno em resposta a um gatilho específico. A reação é recuperada no início do próximo turno do personagem.
 
-Exemplos de reação incluem **Ataque de Oportunidade**, **Proteger** (Combatente), **Antecipar** (armas de haste), **Golpe de Estudo** (Especialista), **Veneno Rápido** e **Recarga Rápida** (Ladino).
+Exemplos de reação incluem **Ataque de Oportunidade**, **Interpor-se** (Combatente e Arauto), **Antecipar** (armas de haste), **Golpe de Estudo** (Especialista), **Veneno Rápido** e **Recarga Rápida** (Ladino).
+
+**Interpor-se** *(reação; só Combatente e Arauto, Capítulo 3).* Quando um aliado adjacente é alvo de um ataque, você pode gastar sua reação para **se tornar o alvo**: o ataque é resolvido contra a sua Esquiva e a sua RD. O Combatente tem a versão superior (*Linha de Frente*): ao se interpor, o ataque também é feito com **Desvantagem**.
 
 ---
 
@@ -89,6 +91,7 @@ A **Esquiva** representa a dificuldade de ser atingido em combate e é calculada
 
 Exceções e modificadores:
 
+- **Especialista:** a *Defesa Astuta* (Capítulo 3) usa o **maior entre Instinto e Mente** no lugar de Instinto, desde que o personagem possa ver o atacante. Contra surpresa, área ou ataque pelas costas, vale a fórmula normal.
 - **Origens:** aplique os modificadores descritos na Origem. **Pele Densa** (Fomoriano) impõe `–1`; **Pequeno** (Halfling) concede `+1` contra ataques à distância.
 - **Armaduras** **não** aumentam a Esquiva — elas protegem exclusivamente por meio da **RD**.
 

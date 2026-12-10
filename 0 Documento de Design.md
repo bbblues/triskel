@@ -26,7 +26,7 @@ A pergunta que o design responde: **como um grupo de aventureiros comuns resolve
 | 1 | **Mesma mesa, qualquer mundo** | Classe = arquétipo, Origem = povo, Ocupação = passado. A matemática não muda com o cenário. | O mesmo personagem atravessa dois mundos trocando só nomes, deuses e mapa. |
 | 2 | **Pé no chão** | A Vitalidade é diária; o que dura é o ferimento. A morte é decidida no fim do combate e o núcleo não tem ressurreição. Itens mágicos são achados de ruína e mercado negro, não mercadoria de loja. Comida, água, sono e luz contam. | Um combate ruim deixa marcas por semanas e ninguém volta de graça. |
 | 3 | **Magia é risco** | Sem slots e sem magia gratuita: o jogador descreve o efeito, o Mestre fixa a CD e a falha cobra o atributo. Arcanista paga Mente; Arauto paga Moral. | Toda conjuração tem CD, teste e consequência — inclusive para quem domina a Forma. |
-| 4 | **Ficha pequena** | Três atributos, nenhuma perícia, treino = Vantagem, uma tabela d20 por classe. | A ficha cabe em uma página e não ganha subsistemas com o nível. |
+| 4 | **Ficha pequena** | Três atributos, nenhuma perícia, treino = Vantagem, um poço de talentos e uma tabela d20 por classe. | A ficha cabe em uma página e não ganha subsistemas com o nível. |
 | 5 | **Progressão por marcos** | Dez marcos por nível, nove subidas, teto 10. Crescimento horizontal; no topo, influência. | Ninguém sobe de nível por abater monstros; o Nv 10 encerra a escala pessoal. |
 | 6 | **Sem cosmologia embutida** | Deuses, reinos, ordens e nomes são reskin. O motor não depende de um mundo. | O livro é jogável sem mapa, sem panteão e sem linha do tempo. |
 
@@ -46,11 +46,11 @@ A pergunta que o design responde: **como um grupo de aventureiros comuns resolve
 | **Evolução** | Nove rolagens (níveis 2–10). Se o dado superar o valor atual, `+1`. | 2.7, 8.4 |
 | **Moral** | 0–8. Base = `(COR+MEN+INS)÷3`, mínimo 2, teto 8; Arauto `+2`. Descanso move 1 ponto para a Base. Moral 0 = Desvantagem em testes de Moral. | 1.3, 8.2 |
 | **Vitalidade** | `10 + 3×COR` (+ talentos). Não há Vitalidade por nível. | 2.6 |
-| **Esquiva** | Base da classe (9 Combatente/Ladino; 8 Arauto/Especialista/Arcanista) + INS + escudo − 2 por ponto de COR faltante na armadura. | 6.9 |
+| **Esquiva** | Base da classe (9 Combatente/Ladino; 8 Arauto/Especialista/Arcanista) + INS + escudo − 2 por ponto de COR faltante na armadura. **Especialista:** usa o maior entre INS e MEN (*Defesa Astuta*). | 2.6, 6.9 |
 | **RD** | Armadura + Armadura Familiar + Origem; **teto 8**. Todo golpe que acerta causa ao menos **1** de dano. | 5.4, 6.10 |
 | **Proficiência** | Treino = Vantagem; sem treino = normal. Armas: todas abertas, ataque pelo **atributo regente** escolhido pelo jogador. Só a magia pune a falta de fluência (Desvantagem). | 1.4, 4 |
 | **Magia** | Sete Formas; CD 8–21; registrada = Vantagem; sem fluência na Forma = Desvantagem; falha custa 1; Desastre custa 1 + 1 Moral (Arauto: 2 Moral). | 7.2 |
-| **Progressão** | Dez marcos por nível; `1d20` na tabela da classe; máximo 10. | 8.4 |
+| **Progressão** | Dez marcos por nível; chassi no Nv 1, talento nos Nv 4/7/10, tabela de crescimento nos Nv 2/3/5/6/8/9; máximo 10. | 8.4 |
 
 *Este quadro é resumo. Se ele divergir do capítulo, o capítulo vence.*
 
@@ -61,12 +61,12 @@ A pergunta que o design responde: **como um grupo de aventureiros comuns resolve
 | Camada | O que é | O que concede | O que não concede |
 | --- | --- | --- | --- |
 | **Origem** | O povo, a cultura, o corpo | 1 idioma + 1 proficiência (ferramenta ou idioma) + 1–2 traços | Bônus de atributo, treino de arma, conjuração |
-| **Classe** | O arquétipo, o papel no grupo | `+1` atributo, Vitalidade, dados de evolução, treinos de ferramenta, fluência em Formas, talentos, equipamento, tabela d20 | Povo, idioma, cultura |
+| **Classe** | O arquétipo, o papel no grupo | `+1` atributo, Vitalidade, dados de evolução, **chassi**, **poço de talentos** (5 de 8), **tabela de crescimento**, treinos de ferramenta, fluência em Formas, equipamento | Povo, idioma, cultura |
 | **Ocupação** | O ofício, o passado | Sorteada em `1d12`; bônus **a definir** (em branco) | Bônus de ataque, treino de arma, conjuração |
 
 **Antecedente** = Origem + Ocupação. A Classe é o arquétipo: qualquer povo pode seguir qualquer Classe.
 
-**Criação (seis passos):** Origem → Classe → Atributos (`2, 1, 1` + `+1` da classe) → Ocupação (sorteada em `1d12`) → derivados (Vitalidade, Esquiva, Moral Base, carga) → fechamento (proficiências, talentos, equipamento, idiomas).
+**Criação (seis passos):** Origem → Classe → Atributos (`2, 1, 1` + `+1` da classe) → Ocupação (sorteada em `1d12`) → derivados (Vitalidade, Esquiva, Moral Base, carga) → fechamento (proficiências, **2 talentos do poço**, equipamento, idiomas).
 
 **O que a ficha tem:** Origem, Classe, Ocupação, os três atributos com o dado de evolução, Moral atual/Base, Vitalidade, Esquiva, RD, carga, proficiências, traços, idiomas, talentos, equipamento, os 10 marcos e as magias registradas (se conjurador).
 
@@ -125,7 +125,7 @@ O documento não finge que o sistema está fechado. O que segue **não** é inva
 
 | Tensão | O problema | Onde |
 | --- | --- | --- |
-| **Domínio de classe** | Ladino e Especialista rolam com Vantagem em **todo** um atributo fora de combate. Isso funciona como "perícias: sim" e esvazia a Vantagem situacional da Ocupação. | 3.2, 3.3, 1.4 |
+| **Domínio de classe** | O Especialista (*Astúcia*) ainda cobre um leque amplo de **Mente fora de combate** — lábia, disfarce, leitura, falsificação, mapas, venenos —, o que beira "perícias: sim" e esvazia a Vantagem situacional da Ocupação. O Ladino foi reduzido a uma lista nomeada de ladinagem (*Domínio da Ladinagem*). | 3.2, 3.3, 1.4 |
 | **Orçamento das Origens** | Não há moeda comum: o Fomoriano tem RD 1 permanente; o Humano, duas proficiências que quase nunca rolam. | 2.2 |
 | **Raridade dos itens** | O pilar diz "itens raros"; o cap. 7 lista itens de raridade **Comum**. | 7.9, §2 |
 | **Nomes** | "Combatente" e "Especialista" são genéricos; **Arauto** substituiu "Druida" para nomear o híbrido de fé, e "Fomoriano" e "Shide" são os últimos nomes de cenário no núcleo. | 2.2, 3 |

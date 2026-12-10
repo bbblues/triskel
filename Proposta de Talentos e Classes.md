@@ -4,6 +4,8 @@
 **Status:** documento de trabalho. **Não é regra** e não substitui o capítulo 3. É a peça que se discute antes de reescrever os capítulos 2, 3 e 9.
 **Leia junto com:** [Análise de Classes e Balanceamento](Análise%20de%20Classes%20e%20Balanceamento.md) — cada conserto abaixo cita o defeito (`D1`…`D14`) que ataca.
 
+> **Nota (2026-12-09):** o Capítulo 3 foi reescrito com esta estrutura (chassi + poço de 8 + tabela de 6 rolagens). Onde a proposta difere do capítulo — categorias de arma, preços, nomes, escudo e interposição —, **o capítulo vence**.
+
 ---
 
 ## 0. Os cinco princípios

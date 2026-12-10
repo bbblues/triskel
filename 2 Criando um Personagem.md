@@ -71,21 +71,22 @@ Com aprovação do Mestre, uma Origem pode trocar um traço:
 
 ### 2.3 Classe
 
-A **Classe** define o arquétipo, o papel no grupo, os treinos de ferramenta, a fluência em Formas, os talentos iniciais, o equipamento, o **Dado de Evolução** e a **tabela d20** de progressão. Ela **não define mais o povo**: qualquer Origem pode seguir qualquer Classe.
+A **Classe** define o arquétipo, o papel no grupo, os treinos de ferramenta, a fluência em Formas, o **chassi**, o **poço de talentos**, o equipamento, o **Dado de Evolução** e a **tabela de crescimento**. Ela **não define mais o povo**: qualquer Origem pode seguir qualquer Classe.
 
 **As cinco classes**
 
 | Classe | Papel | Bônus | Dados de Evolução | Treinos e Formas | Custo de magia |
 | --- | --- | --- | --- | --- | --- |
-| **Combatente** | Linha de frente, armas e armaduras | +1 COR ou INS | COR **1d12 Vant.**; MEN **1d6 Desv.**; INS 1d8 | — (armas não exigem treino) | — |
-| **Ladino** | Infiltração, precisão, mecanismos | +1 INS | COR 1d6; MEN **1d8 Vant.**; INS **1d12 Vant.** | Ladinagem/Armadilhas | — |
-| **Especialista** | Inteligência não mágica: conhecimento, alquimia, medicina, reparos | +1 MEN | COR 1d8; MEN **1d12 Vant.**; INS 1d8 | Alquimia, Medicina, Reparos | — |
-| **Arcanista** | Magia por estudo e disciplina | +1 MEN | COR **1d6 Desv.**; MEN **1d12 Vant.**; INS 1d8 | Fluência em 2 Formas | **Mente** |
-| **Arauto** | Combate e magia por fé (híbrido) | +1 COR ou INS | COR 1d8; MEN 1d8; INS 1d8 | Fluência em 2 Formas | **Moral** |
+| **Combatente** | Linha de frente, armas e armaduras | +1 COR | COR **`1d12++`**; MEN **`1d6--`**; INS **`1d8`** — COR/INS invertíveis a cada nível | — (armas não exigem treino) | — |
+| **Ladino** | Infiltração, precisão, mecanismos | +1 INS | COR `1d6`; MEN **`1d8++`**; INS **`1d12++`** | Ladinagem/Armadilhas | — |
+| **Especialista** | Astúcia, lábia, preparo e apoio | +1 MEN | COR `1d8`; MEN **`1d12++`**; INS `1d8` | Alquimia, Medicina, Reparos | — |
+| **Arcanista** | Magia por estudo e disciplina | +1 MEN | COR **`1d6--`**; MEN **`1d12++`**; INS `1d8` | Fluência em 2 Formas | **Mente** |
+| **Arauto** | Combate e magia por fé (híbrido) | +1 COR ou INS | COR `1d8`; MEN `1d8`; INS `1d8` | Fluência em 2 Formas | **Moral** |
 
 - **Nenhuma camada concede treino de arma:** todas as armas estão abertas a todos (Seção 1.4). A Classe concede treino de ferramenta (Ladino, Especialista) e fluência em Formas (conjuradores).
 - **O custo de magia é da classe:** Arcanista paga Mente; Arauto paga Moral (Capítulo 7).
-- **Detalhes, talentos e tabelas de progressão:** Capítulo 3.
+- **Talentos:** todo personagem escolhe **5 talentos de um poço de 8** — **2 agora**, mais 1 nos Níveis 4, 7 e 10 — e rola **6 vezes** na tabela de crescimento da classe (Níveis 2, 3, 5, 6, 8 e 9).
+- **Detalhes, chassi, talentos e tabelas:** Capítulo 3.
 
 ---
 
@@ -95,7 +96,7 @@ Todos os atributos (**Corpo**, **Mente** e **Instinto**) operam em uma escala de
 
 1. **Base Inicial:** distribua os valores **`2, 1, 1`** entre **Corpo**, **Mente** e **Instinto**, na ordem que preferir.
 2. **Bônus da Classe:** aplique o **`+1`** de atributo concedido pela sua classe (conforme a tabela acima). A **Origem não altera atributos**; o único ajuste na criação é o da classe.
-3. **Dados de Evolução:** anote na ficha, ao lado de cada atributo, o **Dado de Evolução** determinado pela sua classe (`1d6 Desv.`, `1d6`, `1d8`, `1d8 Vant.` ou `1d12 Vant.`). Esses dados serão usados sempre que você subir de nível.
+3. **Dados de Evolução:** anote na ficha, ao lado de cada atributo, o **Dado de Evolução** determinado pela sua classe (`1d6--`, `1d6`, `1d8`, `1d8++` ou `1d12++`). Esses dados serão usados sempre que você subir de nível. **Combatentes:** anote `Corpo 1d12++` e `Instinto 1d8`; antes de cada subida você pode trocar os dois (*Estilo de Vanguarda*, Capítulo 3).
 
 **Exemplo:** um jogador cria um **Anão Arauto**. Distribui `2` em Corpo, `1` em Mente e `1` em Instinto. Aplica o `+1 Corpo` da classe, começando no Nível 1 com **COR 3, MEN 1, INS 1**. Anota os Dados de Evolução (`COR 1d8 | MEN 1d8 | INS 1d8`).
 
@@ -136,8 +137,10 @@ A **Ocupação** é o ofício que o personagem exercia antes de se aventurar. Di
 
 ### 2.6 Valores Derivados
 
+As fórmulas abaixo são **as mesmas para todas as classes**. A classe só altera a **base de Esquiva** (Capítulo 3); o Especialista é a única exceção de atributo (*Defesa Astuta*).
+
 - **Vitalidade Máxima:** **`10 + (3 × Corpo permanente)`**, somada a eventuais bônus de talentos como *Vigor*. Reduções temporárias de Corpo por Fome **não** reduzem sua Vitalidade máxima.
-- **Esquiva:** **`Base da classe + Instinto`** (+ bônus de escudo, – penalidades de armadura, conforme os Capítulos 5 e 6). As bases estão no Capítulo 6 (Combatente 9, Ladino 9, Arauto 8, Especialista 8, Arcanista 8). Aplique depois os modificadores de Origem: **Pele Densa** impõe `–1`; **Pequeno** concede `+1` contra ataques à distância.
+- **Esquiva:** **`Base da classe + Instinto`** (+ bônus de escudo, – `2` por ponto de Corpo faltante na armadura ou no escudo, conforme os Capítulos 5 e 6). A base de cada classe está na visão geral do Capítulo 3 e na seção 6.9. **Especialista:** a *Defesa Astuta* usa o **maior entre Instinto e Mente** no lugar de Instinto, desde que você **possa ver** o atacante; contra surpresa, área ou ataque pelas costas, vale a fórmula normal. **Origens:** **Pele Densa** impõe `–1`; **Pequeno** concede `+1` contra ataques à distância.
 - **Moral Base:** **`(COR + MEN + INS) ÷ 3`** arredondado para baixo, mínimo `2`, teto `8` (Arautos somam `+2` à fórmula, teto `8`).
 - **Capacidade de Carga:** **`2 + Corpo`** espaços sem mochila (+ **`5 + Corpo`** espaços com uma mochila de viagem).
 
@@ -156,9 +159,9 @@ A **Ocupação** é o ofício que o personagem exercia antes de se aventurar. Di
 
 Ao completar **10 marcos** (Capítulo 8), o personagem sobe de nível (até o **nível máximo 10**) e recebe:
 
-1. **Testes de Evolução de Atributos:** para **cada um** dos seus três atributos (`COR`, `MEN` e `INS`), role o **Dado de Evolução** da sua classe. Se o resultado for **maior** que o valor atual do atributo, aquele atributo aumenta em **+1** (teto global **`8`**; o teto natural é o valor máximo do dado — `1d6` para em `6`). Em seguida, atualize seus valores derivados: cada `+1` em **Corpo** aumenta automaticamente sua Vitalidade máxima em **`+3`**; recalcule também a **Moral Base** caso a soma dos três atributos tenha mudado de faixa.
+1. **Testes de Evolução de Atributos:** para **cada um** dos seus três atributos (`COR`, `MEN` e `INS`), role o **Dado de Evolução** da sua classe. **Combatente:** antes de rolar, escolha a distribuição dos dados de Corpo e Instinto — `1d12++`/`1d8` ou o contrário (*Estilo de Vanguarda*, Capítulo 3). Se o resultado for **maior** que o valor atual do atributo, aquele atributo aumenta em **+1** (teto global **`8`**; o teto natural é o valor máximo do dado — `1d6` para em `6`). Em seguida, atualize seus valores derivados: cada `+1` em **Corpo** aumenta automaticamente sua Vitalidade máxima em **`+3`**; recalcule também a **Moral Base** caso a soma dos três atributos tenha mudado de faixa.
    - *Válvula de teto:* se um atributo já atingiu seu teto máximo e não pode mais evoluir, ao subir de nível o personagem ganha **`+1` de Vitalidade máxima** ou pode fazer **1 teste extra** em outro atributo ainda abaixo do teto (à sua escolha).
-2. **Rolagem na Tabela de Classe:** role `1d20` na tabela de progressão exclusiva da sua classe (Capítulo 3). Se a entrada sorteada já estiver no teto (por exemplo, *Especialização em Dano* no `+3` ou *Primor* no limite por Forma), role novamente até obter um resultado válido.
+2. **Ganho do nível:** nos Níveis **2, 3, 5, 6, 8 e 9**, role `1d20` na **tabela de crescimento** da sua classe (Capítulo 3); se a entrada sorteada já estiver no teto (por exemplo, *Especialização em Dano* no `+3` ou *Primor* no limite por Forma), role novamente até obter um resultado válido. Nos Níveis **4, 7 e 10**, escolha **1 talento** do poço da sua classe (Capítulo 3).
 
 ---
 

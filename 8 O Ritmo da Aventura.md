@@ -7,7 +7,7 @@ Este capítulo trata do fluxo da campanha: exploração, oscilações da Moral, 
 ### 8.1 Exploração e Jogabilidade
 
 - **Escuridão total:** sem fonte de luz ou visão especial, qualquer tarefa dependente da visão sofre **Desvantagem**.
-- **Furtividade:** mover-se sem ser detectado exige um teste de **Instinto** (o Ladino rola com **Vantagem** fora de combate por *Domínio do Instinto*; armaduras pesadas ou mochila podem impor Desvantagem a critério do Mestre).
+- **Furtividade:** mover-se sem ser detectado exige um teste de **Instinto** (o Ladino rola com **Vantagem** fora de combate por *Domínio da Ladinagem*; armaduras pesadas ou mochila podem impor Desvantagem a critério do Mestre).
 - **Sobrevivência:** as regras de Fome, Sede e Fadiga (Capítulo 5) garantem que cada dia de viagem consuma suprimentos e torne o planejamento essencial.
 
 ---
@@ -42,9 +42,9 @@ A ficha possui **10 círculos**; ao preencher todos os 10 marcos, o personagem s
 
 #### Ao Subir de Nível (Níveis 2 a 10)
 
-1. **Evolução Assimétrica de Atributos:** para **cada atributo** (`COR`, `MEN` e `INS`), role o **Dado de Evolução** da sua classe (`1d6 Desv.`, `1d6`, `1d8`, `1d8 Vant.` ou `1d12 Vant.`). Se o resultado for **maior** que o valor atual, o atributo aumenta em **+1** (teto global **8**; o teto natural é o valor máximo do dado — `1d6` para em `6`). Atualize os valores derivados: cada `+1` em **Corpo** eleva sua **Vitalidade máxima** em **`+3`** (`10 + 3 × COR` + talentos), e recalcule a **Moral Base** se a soma dos atributos permanentes mudou de faixa.
+1. **Evolução Assimétrica de Atributos:** para **cada atributo** (`COR`, `MEN` e `INS`), role o **Dado de Evolução** da sua classe (`1d6--`, `1d6`, `1d8`, `1d8++` ou `1d12++`). **Combatente:** antes de rolar, escolha a distribuição dos dados de Corpo e Instinto — `1d12++`/`1d8` ou o contrário (*Estilo de Vanguarda*, Capítulo 3). Se o resultado for **maior** que o valor atual, o atributo aumenta em **+1** (teto global **8**; o teto natural é o valor máximo do dado — `1d6` para em `6`). Atualize os valores derivados: cada `+1` em **Corpo** eleva sua **Vitalidade máxima** em **`+3`** (`10 + 3 × COR` + talentos), e recalcule a **Moral Base** se a soma dos atributos permanentes mudou de faixa.
    - Se o atributo já estiver no teto, ganhe **`+1` Vitalidade máxima** ou faça **1 teste extra** em outro atributo abaixo do teto.
-2. **Tabela de Classe:** role `1d20` na tabela de progressão exclusiva da sua classe (Capítulo 3).
+2. **Ganho do Nível:** nos Níveis **2, 3, 5, 6, 8 e 9**, role `1d20` na **tabela de crescimento** da sua classe (Capítulo 3); se a entrada já estiver no teto, role novamente. Nos Níveis **4, 7 e 10**, escolha **1 talento** do poço da sua classe (Capítulo 3). O total na campanha é **6 rolagens e 5 talentos**.
 
 #### Nível Máximo (10) e Evolução Social
 

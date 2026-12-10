@@ -10,6 +10,8 @@ Os dados usados são d4, d6, d8, d10, d12 e d20.
 
 **Vantagem e Desvantagem** aplicam-se a qualquer rolagem de dados (testes, ataques, dano, evolução de atributos, etc.). Circunstâncias favoráveis concedem **Vantagem** (role dois dados e use o maior resultado); circunstâncias desfavoráveis impõem **Desvantagem** (role dois dados e use o menor). Múltiplas fontes não se acumulam, e Vantagem e Desvantagem se anulam mutuamente.
 
+**Notação:** `1d12++` é **1d12 com Vantagem** — role dois d12 e use o maior; `1d6--` é **1d6 com Desvantagem** — role dois d6 e use o menor. O sinal duplo lembra que são **dois dados**, não um bônus: `1d8+1` continua sendo "um d8 mais 1". Vale para qualquer dado, de `d4` a `d20`.
+
 **Margem:** a margem é a diferença entre o valor obtido no teste e o valor que se precisava para passar. Uma margem positiva indica quantos pontos foram obtidos além do necessário; uma margem negativa indica quantos pontos faltaram para se alcançar o sucesso.
 
 ---
